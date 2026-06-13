@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Owner Approval Checklist</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+
+<style>
+:root { color-scheme: light; }
+html { font-size: 16px; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  line-height: 1.62;
+  color: #171717;
+  background: #f8f5ed;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 52px 42px 80px;
+}
+h1, h2, h3 { line-height: 1.12; color: #0b0b0b; }
+h1 { font-size: 2.55rem; letter-spacing: -0.04em; margin: 0 0 1rem; }
+h2 { font-size: 1.75rem; letter-spacing: -0.02em; border-top: 1px solid #d8d2c5; padding-top: 1.25rem; margin-top: 2.2rem; }
+h3 { font-size: 1.25rem; margin-top: 1.6rem; }
+p, li { font-size: 0.98rem; }
+a { color: #1A6BFF; }
+blockquote { border-left: 4px solid #1A6BFF; margin-left: 0; padding: 0.8rem 1rem; background: #fff; }
+code, pre { font-family: "SFMono-Regular", Consolas, monospace; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #111; color: #f4f4ec; border-radius: 14px; padding: 1rem; font-size: 0.82rem; line-height: 1.45; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px solid #d8d2c5; padding: 0.45rem; vertical-align: top; }
+hr { border: 0; border-top: 1px solid #d8d2c5; margin: 2rem 0; }
+@page { margin: 18mm 16mm; }
+@media print {
+  body { background: #fff; padding: 0; }
+  h1 { page-break-after: avoid; }
+  h2, h3 { page-break-after: avoid; }
+  pre, blockquote, table { page-break-inside: avoid; }
+}
+</style>
+
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Owner Approval Checklist</h1>
+</header>
+<h1 id="owner-approval-gates-checklist">Owner Approval Gates
+Checklist</h1>
+<p>AI drafts. The owner approves risky action.</p>
+<h2 id="how-to-use-this-download">How to use this download</h2>
+<p>Use this resource for: The red-line checklist for money, accounts,
+credentials, public posts, deletes, deploys, and regulated claims.</p>
+<ul>
+<li>If you are new, start with the 20-Minute AI Starter Workflow, then
+use the full book and workbook as your main path.</li>
+<li>Keep the Owner Approval Gates Checklist nearby before acting on
+anything risky.</li>
+<li>Use PDF for reading/printing, HTML for browser reading, and
+Markdown/TXT for AI study sources where available.</li>
+<li>Treat AI outputs as drafts. Use PASS / HOLD before money, accounts,
+public posts, deletes, deploys, customer/private data, code changes, or
+regulated claims.</li>
+</ul>
+<h2 id="optional-learn-it-with-notebooklm">Optional: learn it with
+NotebookLM</h2>
+<p>NotebookLM is a third-party Google tool. If you use it, upload only
+public DWAI downloads or copied public resource URLs. Do not upload
+private notes, secrets, customer data, account screenshots, or completed
+workbook pages.</p>
+<ol type="1">
+<li>Create or open a NotebookLM notebook.</li>
+<li>Add the public DWAI PDFs, Markdown files, or public resource page
+URLs as sources.</li>
+<li>Ask NotebookLM: "Using only these DWAI sources, explain the path in
+plain English, make me a 7-day study plan, quiz me, and flag anything
+involving secrets, accounts, money, public posting, deletion,
+deployment, customer or private data, code changes, or regulated claims
+as HOLD."</li>
+<li>If your NotebookLM account has <strong>Video Overview</strong>,
+generate one for a video-style walkthrough. If Video Overview is not
+available, use Audio Overview, briefing docs, study guides, or
+source-grounded Q&amp;A instead.</li>
+<li>Check NotebookLM's answer against the source citations before
+acting. AI study aids are drafts, not owner approval.</li>
+</ol>
+<p>Do <strong>not</strong> upload completed workbook pages, context
+cards, customer/private data, private business records, passwords, API
+keys, 2FA or recovery codes, medical, legal, financial, tax, crisis, or
+sensitive personal details unless you have intentionally replaced them
+with placeholders and accept the tool's data terms.</p>
+<h2 id="draft-only-rule">Draft-only rule</h2>
+<p>The AI may help draft, sort, summarize, question, explain, compare,
+or plan. It may not approve, purchase, publish, send, delete, diagnose,
+treat, advise professionally, bypass security, or act on your behalf
+without explicit review and approval.</p>
+<h2 id="owner-approval-required-for">Owner approval required for</h2>
+<ul>
+<li>Money, payments, subscriptions, invoices, cards, or purchasing
+decisions.</li>
+<li>Accounts, logins, settings, providers, passwords, API keys, tokens,
+cookies, private keys, recovery codes, or 2FA.</li>
+<li>Public posts, emails, DMs, comments, customer messages, or external
+sends.</li>
+<li>Legal, medical, financial, tax, safety, clinical, crisis, or
+regulated decisions.</li>
+<li>Deletion or destructive changes.</li>
+<li>Commitments to other people.</li>
+<li>Code, deployment, repos, domain/DNS, or infrastructure changes.</li>
+</ul>
+<h2 id="checklist-before-action">Checklist before action</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Does this touch a red-line
+area?</label></li>
+<li><label><input type="checkbox" />Do I understand what will
+happen?</label></li>
+<li><label><input type="checkbox" />Have I verified facts outside the
+AI?</label></li>
+<li><label><input type="checkbox" />Am I comfortable owning the
+outcome?</label></li>
+<li><label><input type="checkbox" />Would I still do this if the AI
+answer was wrong?</label></li>
+</ul>
+<p>If no, HOLD.</p>
+<h2 id="practice-draft-do-or-stop">Practice: draft, do, or stop?</h2>
+<ol type="1">
+<li><p>AI suggests three subject lines for an email. Draft is okay.
+Owner reviews before sending.</p></li>
+<li><p>AI offers to send the email for you. Stop. Owner approval
+required.</p></li>
+<li><p>AI summarizes public articles for research. Usually okay. Owner
+checks sources and assumptions.</p></li>
+<li><p>AI asks for your password to connect an account. Stop. Do not
+share credentials.</p></li>
+<li><p>AI suggests deleting old files to clean up a folder. Stop. Owner
+approval required.</p></li>
+</ol>
+<hr />
+<h2 id="important-boundary">Important boundary</h2>
+<p>DWAI shares practical AI and AI-developer-path resources for
+thinking, drafting, organizing, researching, reviewing, learning,
+coding, debugging, testing, building small AI apps, and shipping
+owner-controlled projects. This is not therapy, counselling, diagnosis,
+ADHD or addiction treatment, medical advice, legal advice, financial
+advice, tax advice, crisis support, regulated professional advice, or a
+guarantee of clarity, productivity, income, saved time, business
+results, jobs, clients, or any personal outcome. AI outputs are drafts.
+The owner approves risky action.</p>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "name": "AI for the People Starter Kit",
+  "version": "0.1.0",
+  "promise": "Day-one beginner to AI operator, developer, entrepreneur, and professional through visible artifacts and owner-gated systems.",
+  "tracks": [
+    {
+      "id": "00-day-one",
+      "title": "Day One: Safe AI Use",
+      "artifact": "20-minute workflow + context card"
+    },
+    {
+      "id": "01-operator",
+      "title": "Personal / Work Operator",
+      "artifact": "repeatable weekly self-update loop"
+    },
+    {
+      "id": "02-developer",
+      "title": "Developer Foundations",
+      "artifact": "small local project with spec, tests, and README"
+    },
+    {
+      "id": "03-agent-systems",
+      "title": "Agent and Review Systems",
+      "artifact": "builder-review-fix-verify loop"
+    },
+    {
+      "id": "04-entrepreneur-professional",
+      "title": "Entrepreneur / Professional",
+      "artifact": "proof-first offer or operating workflow"
+    },
+    {
+      "id": "05-capstone",
+      "title": "Capstone",
+      "artifact": "portfolio-quality system with case study"
+    }
+  ],
+  "owner_gates": [
+    "money",
+    "accounts",
+    "public posting",
+    "deletes",
+    "deploys",
+    "customer/private data",
+    "code changes",
+    "regulated claims"
+  ]
+}

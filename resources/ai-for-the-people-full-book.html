@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Full AI for the People Book</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+
+<style>
+:root { color-scheme: light; }
+html { font-size: 16px; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  line-height: 1.62;
+  color: #171717;
+  background: #f8f5ed;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 52px 42px 80px;
+}
+h1, h2, h3 { line-height: 1.12; color: #0b0b0b; }
+h1 { font-size: 2.55rem; letter-spacing: -0.04em; margin: 0 0 1rem; }
+h2 { font-size: 1.75rem; letter-spacing: -0.02em; border-top: 1px solid #d8d2c5; padding-top: 1.25rem; margin-top: 2.2rem; }
+h3 { font-size: 1.25rem; margin-top: 1.6rem; }
+p, li { font-size: 0.98rem; }
+a { color: #1A6BFF; }
+blockquote { border-left: 4px solid #1A6BFF; margin-left: 0; padding: 0.8rem 1rem; background: #fff; }
+code, pre { font-family: "SFMono-Regular", Consolas, monospace; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #111; color: #f4f4ec; border-radius: 14px; padding: 1rem; font-size: 0.82rem; line-height: 1.45; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px solid #d8d2c5; padding: 0.45rem; vertical-align: top; }
+hr { border: 0; border-top: 1px solid #d8d2c5; margin: 2rem 0; }
+@page { margin: 18mm 16mm; }
+@media print {
+  body { background: #fff; padding: 0; }
+  h1 { page-break-after: avoid; }
+  h2, h3 { page-break-after: avoid; }
+  pre, blockquote, table { page-break-inside: avoid; }
+}
+</style>
+
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Full AI for the People Book</h1>
+</header>
+<h1 id="ai-for-the-people--day-one-to-ai-developer">AI for the People —
+Day One to AI Developer</h1>
+<h2
+id="a-free-beginner-safe-book-for-becoming-an-ai-developer-from-the-ground-up">A
+free, beginner-safe book for becoming an AI developer from the ground
+up</h2>
+<p><strong>Start with one safe AI workflow. Finish with small AI apps,
+tests, review gates, RAG basics, agent patterns, deployment checklists,
+and a portfolio capstone.</strong></p>
+<p>AI built by people, for people.</p>
+<p>This book is the free public side of DWAI. It is not a teaser and it
+is not just a prompt pack. It is a path: from day one, through developer
+foundations, into AI-assisted coding, AI app patterns, responsible
+agents, evaluation, and safe shipping habits.</p>
+<p>It does not promise a job, income, instant mastery, productivity,
+business results, or a guaranteed personal outcome. It gives you a
+practical curriculum, projects, review gates, and a way to keep learning
+without handing authority to AI.</p>
+<p>Before you paste anything into an AI tool: use placeholders for names
+and private details. Do not paste passwords, API keys, 2FA codes,
+recovery codes, private tokens, card details, medical records, legal
+documents requiring advice, regulated financial records, customer data,
+or sensitive account access.</p>
+<h2 id="how-to-use-this-book">How to use this book</h2>
+<p>Do not try to become advanced by skipping the basics. The path is
+layered:</p>
+<ol type="1">
+<li><strong>Use AI safely</strong> — learn drafts, review, owner gates,
+and no-secrets habits.</li>
+<li><strong>Think like a developer</strong> — folders, files, Terminal,
+editor, Git, debugging.</li>
+<li><strong>Write small programs</strong> — HTML, CSS,
+JavaScript/TypeScript, Python, JSON, HTTP.</li>
+<li><strong>Use AI as a coding partner</strong> — specs, diffs, tests,
+explanations, reviews.</li>
+<li><strong>Build AI features</strong> — model calls, structured
+outputs, retrieval, tools, evals.</li>
+<li><strong>Ship safely</strong> — privacy, cost controls, logs,
+rollback, and owner approval.</li>
+<li><strong>Prove it with projects</strong> — a portfolio that shows
+what you can build and verify.</li>
+</ol>
+<p>If a chapter feels too hard, mark HOLD, reduce the task, and repeat
+the smallest working version. That is what developers do.</p>
+<h2 id="how-to-use-this-download">How to use this download</h2>
+<p>Use this resource for: The complete free path: safe AI foundations,
+developer setup, coding basics, AI-assisted coding, first AI API app,
+RAG/tool-calling basics, tests, deployment checks, and portfolio
+capstone.</p>
+<ul>
+<li>If you are new, start with the 20-Minute AI Starter Workflow, then
+use the full book and workbook as your main path.</li>
+<li>Keep the Owner Approval Gates Checklist nearby before acting on
+anything risky.</li>
+<li>Use PDF for reading/printing, HTML for browser reading, and
+Markdown/TXT for AI study sources where available.</li>
+<li>Treat AI outputs as drafts. Use PASS / HOLD before money, accounts,
+public posts, deletes, deploys, customer/private data, code changes, or
+regulated claims.</li>
+</ul>
+<h2 id="optional-learn-it-with-notebooklm">Optional: learn it with
+NotebookLM</h2>
+<p>NotebookLM is a third-party Google tool. If you use it, upload only
+public DWAI downloads or copied public resource URLs. Do not upload
+private notes, secrets, customer data, account screenshots, or completed
+workbook pages.</p>
+<ol type="1">
+<li>Create or open a NotebookLM notebook.</li>
+<li>Add the public DWAI PDFs, Markdown files, or public resource page
+URLs as sources.</li>
+<li>Ask NotebookLM: "Using only these DWAI sources, explain the path in
+plain English, make me a 7-day study plan, quiz me, and flag anything
+involving secrets, accounts, money, public posting, deletion,
+deployment, customer or private data, code changes, or regulated claims
+as HOLD."</li>
+<li>If your NotebookLM account has <strong>Video Overview</strong>,
+generate one for a video-style walkthrough. If Video Overview is not
+available, use Audio Overview, briefing docs, study guides, or
+source-grounded Q&amp;A instead.</li>
+<li>Check NotebookLM's answer against the source citations before
+acting. AI study aids are drafts, not owner approval.</li>
+</ol>
+<p>Do <strong>not</strong> upload completed workbook pages, context
+cards, customer/private data, private business records, passwords, API
+keys, 2FA or recovery codes, medical, legal, financial, tax, crisis, or
+sensitive personal details unless you have intentionally replaced them
+with placeholders and accept the tool's data terms.</p>
+<h2 id="what-ai-developer-means-here">What “AI developer” means
+here</h2>
+<p>An AI developer is not someone who blindly asks a model to “make an
+app.” An AI developer can:</p>
+<ul>
+<li>define a user problem and acceptance criteria;</li>
+<li>set up a private project workspace;</li>
+<li>read and edit code with AI help without losing ownership;</li>
+<li>use Git to track changes and recover mistakes;</li>
+<li>call APIs safely with environment variables;</li>
+<li>build simple web, script, or automation projects;</li>
+<li>add AI features such as prompts, structured outputs, retrieval, and
+tools;</li>
+<li>test outputs instead of trusting vibes;</li>
+<li>protect secrets, users, data, costs, and public actions;</li>
+<li>document what the system does, what it does not do, and how to
+maintain it.</li>
+</ul>
+<p>The goal is not to memorize everything. The goal is to become a
+builder who can learn, test, debug, and ship small useful AI systems
+responsibly.</p>
+<hr />
+<h1 id="part-i--day-one-safe-ai-foundations">Part I — Day one: safe AI
+foundations</h1>
+<h2 id="chapter-1--the-promise-and-the-boundary">Chapter 1 — The promise
+and the boundary</h2>
+<p>AI can help you learn faster, draft faster, compare options, explain
+code, write small programs, review mistakes, and design workflows. It
+cannot take ownership for you.</p>
+<p>Your first developer habit is not coding. It is <strong>owner
+control</strong>.</p>
+<p>Use this rule everywhere:</p>
+<blockquote>
+<p>AI drafts and explains. I decide, test, approve, and own the
+result.</p>
+</blockquote>
+<p>Your first artifact:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># My AI Developer Boundary Note</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>I am using AI to learn and build.</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>I will not paste secrets, passwords, API keys, 2FA codes, customer data, private</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>records, or sensitive account access into chat.</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>I will not let AI spend money, publish, send, delete, deploy, change accounts, or</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>make commitments without explicit owner approval.</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>I will test important outputs before trusting them.</span></code></pre></div>
+<h2 id="chapter-2--your-first-20-minute-ai-workflow">Chapter 2 — Your
+first 20-minute AI workflow</h2>
+<p>Before code, learn the loop. Open ChatGPT, Claude, Gemini, or another
+AI chat tool and choose one non-sensitive task: organize notes, explain
+a concept, plan a tiny project, research a tool, or draft a README.</p>
+<p>Paste this:</p>
+<pre class="text"><code>I am new to using AI as a system. Help me build one tiny routine from a real task.
+
+My task:
+[turn messy notes into a plan / draft an email / research a decision / learn a topic]
+
+My messy input:
+[paste non-sensitive notes, or replace private details with placeholders]
+
+My goal:
+[what I want back]
+
+My red lines:
+Do not send messages, post publicly, spend money, change accounts, delete anything,
+make commitments, make final decisions for me, ask for secrets, or continue if my
+input contains sensitive/private material that should be replaced with placeholders.
+Do not make therapy, counselling, diagnosis, treatment, medical, legal, financial,
+tax, crisis, regulated-advice, or guaranteed-outcome claims.
+
+Please give me:
+1. a plain-English name for this workflow;
+2. the inputs you need next time;
+3. a useful first draft or organized output;
+4. a checklist I can use to review it;
+5. anything risky that needs owner approval;
+6. one sentence I should add to my context card for next time.</code></pre>
+<p>Review the output with three labels:</p>
+<ul>
+<li><strong>PASS</strong> — safe enough to use after your review.</li>
+<li><strong>HOLD</strong> — missing context, risky action, or owner
+decision required.</li>
+<li><strong>FIX</strong> — useful direction, but needs revision before
+you use it.</li>
+</ul>
+<p>The developer habit is the loop: ask, inspect, test, update.</p>
+<h2
+id="chapter-3--learn-with-ai-without-outsourcing-understanding">Chapter
+3 — Learn with AI without outsourcing understanding</h2>
+<p>Do not ask AI to “teach me everything.” Ask for a loop:</p>
+<pre class="text"><code>Teach me this like a practical system.
+
+Topic/workflow: [what I want to learn]
+Outcome I want: [what I should be able to do]
+My current level: [beginner/intermediate/what I already know]
+Constraints: [time, tools, budget, platform, risks]
+
+Please:
+1. explain the mental model;
+2. show the workflow step by step;
+3. give 3 examples;
+4. quiz me to find gaps;
+5. correct my understanding;
+6. give me one small practice task;
+7. define how I verify whether I did it correctly;
+8. suggest how to update my notes/prompts after the attempt;
+9. keep risky actions draft-only and flag anything that needs owner approval.
+
+Do not make therapy, counselling, diagnosis, treatment, medical, legal,
+financial, tax, crisis, regulated-advice, or guaranteed-outcome claims.</code></pre>
+<p>For every topic in this book, use the same pattern:</p>
+<ol type="1">
+<li>Ask for the mental model.</li>
+<li>Ask for the smallest working example.</li>
+<li>Predict what will happen before running it.</li>
+<li>Run or inspect it.</li>
+<li>Explain the result back in your own words.</li>
+<li>Ask AI to quiz you.</li>
+<li>Update your notes.</li>
+</ol>
+<p>You are not learning if you cannot explain the output without the
+AI.</p>
+<h2 id="chapter-4--owner-gates-for-future-developers">Chapter 4 — Owner
+gates for future developers</h2>
+<p>Developer work touches risky surfaces quickly. These require owner
+approval:</p>
+<ul>
+<li>installing software;</li>
+<li>creating accounts or paid plans;</li>
+<li>using API keys or environment variables;</li>
+<li>changing Git remotes or pushing code;</li>
+<li>making a repo public;</li>
+<li>deploying to Vercel, Netlify, Cloudflare, Firebase, Supabase,
+Render, Railway, AWS, Google Cloud, Azure, or any provider;</li>
+<li>changing DNS/domains;</li>
+<li>sending emails, DMs, comments, or public posts;</li>
+<li>deleting files, databases, buckets, repos, or deployments;</li>
+<li>using real customer/private data;</li>
+<li>running commands you do not understand, especially
+<code>sudo</code>, <code>rm -rf</code>, recursive permission changes, or
+install scripts piped into a shell.</li>
+</ul>
+<p>If unsure, HOLD.</p>
+<h2 id="chapter-5--the-developer-learning-log">Chapter 5 — The developer
+learning log</h2>
+<p>Create one notes file. Call it <code>LEARNING-LOG.md</code>.</p>
+<p>Use this structure:</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Learning Log</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">## Today’s topic</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="fu">## What I tried</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="fu">## What worked</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="fu">## What failed</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="fu">## Error messages I saw</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="fu">## What I think the error means</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## One thing I can now explain</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a><span class="fu">## One thing still unclear</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="fu">## Owner gates / risks noticed</span></span></code></pre></div>
+<p>A full AI developer is built by repeated logs, not by one perfect
+tutorial.</p>
+<hr />
+<h1 id="part-ii--developer-foundations-from-zero">Part II — Developer
+foundations from zero</h1>
+<h2 id="chapter-6--set-up-your-developer-workspace">Chapter 6 — Set up
+your developer workspace</h2>
+<p>A beginner-safe workspace has four layers:</p>
+<ol type="1">
+<li><strong>A project folder</strong> — one place for files.</li>
+<li><strong>An editor</strong> — usually VS Code or another code
+editor.</li>
+<li><strong>A terminal</strong> — the command line for running
+tools.</li>
+<li><strong>Version history</strong> — Git, so you can see and recover
+changes.</li>
+</ol>
+<p>Suggested local folder structure:</p>
+<pre class="text"><code>ai-learning/
+  00-notes/
+    LEARNING-LOG.md
+    CONTEXT.md
+  01-html-css-js/
+  02-python/
+  03-api-basics/
+  04-ai-api-app/
+  05-rag-demo/
+  06-agent-demo/
+  07-capstone/</code></pre>
+<p>Do not put API keys, passwords, private exports, client data, or
+personal records inside practice folders.</p>
+<h2 id="chapter-7--terminal-basics-without-fear">Chapter 7 — Terminal
+basics without fear</h2>
+<p>The Terminal lets you move through folders and run tools. Learn these
+ideas first:</p>
+<ul>
+<li><code>pwd</code> means “where am I?”</li>
+<li><code>ls</code> means “what is here?”</li>
+<li><code>cd folder-name</code> means “move into this folder.”</li>
+<li><code>mkdir folder-name</code> means “make a folder.”</li>
+<li><code>touch file-name</code> means “make a blank file.”</li>
+<li><code>cp source destination</code> copies.</li>
+<li><code>mv source destination</code> moves or renames.</li>
+</ul>
+<p>Beginner safety rules:</p>
+<ul>
+<li>Do not run a command you cannot explain in plain English.</li>
+<li>Ask AI to explain commands before you run them.</li>
+<li>Avoid <code>sudo</code> until you know why elevated permission is
+required.</li>
+<li>Avoid <code>rm -rf</code> in tutorials unless you fully understand
+the path and have a backup.</li>
+<li>Avoid copy-pasting install scripts from random websites.</li>
+</ul>
+<p>Practice task:</p>
+<ol type="1">
+<li>Create a folder called <code>terminal-practice</code>.</li>
+<li>Create <code>notes.md</code> inside it.</li>
+<li>Write one sentence in the file using your editor.</li>
+<li>Use Terminal to show where the file lives.</li>
+<li>Log what each command did.</li>
+</ol>
+<p>PASS means you can explain the folder path and undo the test
+safely.</p>
+<h2 id="chapter-8--editor-basics-vs-code-or-equivalent">Chapter 8 —
+Editor basics: VS Code or equivalent</h2>
+<p>Your editor is where code becomes visible. Learn these moves:</p>
+<ul>
+<li>open a folder, not just one file;</li>
+<li>use the file tree;</li>
+<li>search across files;</li>
+<li>open the integrated terminal;</li>
+<li>format a file;</li>
+<li>read errors in the Problems panel;</li>
+<li>compare changes before accepting AI edits.</li>
+</ul>
+<p>Ask AI:</p>
+<pre class="text"><code>I am new to VS Code. Explain the file tree, integrated terminal, search, source
+control, and Problems panel like I am learning to build AI apps. Give me one
+10-minute practice task and a PASS/HOLD checklist.</code></pre>
+<p>Practice task: open your <code>ai-learning</code> folder, create
+<code>CONTEXT.md</code>, and write:</p>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Project Context</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>I am learning to become an AI developer.</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>I prefer small steps, explanations, tests, and owner gates before risky actions.</span></code></pre></div>
+<h2 id="chapter-9--git-and-github-without-making-things-public">Chapter
+9 — Git and GitHub without making things public</h2>
+<p>Git tracks changes. GitHub can store a remote copy. You do not need a
+public repo to learn. Private first is the default.</p>
+<p>Learn these Git concepts:</p>
+<ul>
+<li><strong>repository</strong> — a folder with history;</li>
+<li><strong>commit</strong> — a saved checkpoint;</li>
+<li><strong>diff</strong> — what changed;</li>
+<li><strong>branch</strong> — a separate line of work;</li>
+<li><strong>remote</strong> — a copy somewhere else, such as
+GitHub;</li>
+<li><strong><code>.gitignore</code></strong> — files Git should not
+track, especially <code>.env</code>.</li>
+</ul>
+<p>First Git practice:</p>
+<pre class="text"><code>Create a private practice repo. Add README.md, CONTEXT.md, and LEARNING-LOG.md.
+Commit only safe files. Do not push public. Do not include API keys or .env files.</code></pre>
+<p>Before every commit, ask:</p>
+<ul>
+<li>Did I inspect the diff?</li>
+<li>Did I accidentally include secrets?</li>
+<li>Does the commit message explain the change?</li>
+<li>Is the repo private if pushed?</li>
+<li>Would I be okay if this file became public by mistake?</li>
+</ul>
+<h2
+id="chapter-10--html-css-and-javascript-for-your-first-web-surface">Chapter
+10 — HTML, CSS, and JavaScript for your first web surface</h2>
+<p>You can build an AI app without being a designer, but you need the
+basics of the web.</p>
+<p>Mental model:</p>
+<ul>
+<li><strong>HTML</strong> gives structure.</li>
+<li><strong>CSS</strong> gives style and layout.</li>
+<li><strong>JavaScript</strong> gives behavior.</li>
+</ul>
+<p>Project 1: build a local “AI Learning Dashboard” page.</p>
+<p>Required files:</p>
+<pre class="text"><code>01-html-css-js/
+  index.html
+  styles.css
+  app.js
+  README.md</code></pre>
+<p>Features:</p>
+<ul>
+<li>a heading;</li>
+<li>a textarea for a learning note;</li>
+<li>a button that adds the note to a list;</li>
+<li>a PASS/HOLD selector;</li>
+<li>no external accounts, no API keys, no deployment.</li>
+</ul>
+<p>Acceptance criteria:</p>
+<ul>
+<li>page opens locally;</li>
+<li>notes can be added;</li>
+<li>no secrets are requested;</li>
+<li>README explains how to run it;</li>
+<li>you can explain what each file does.</li>
+</ul>
+<h2 id="chapter-11--javascript-and-typescript-foundations">Chapter 11 —
+JavaScript and TypeScript foundations</h2>
+<p>JavaScript makes web pages interactive. TypeScript adds types so
+mistakes are caught earlier.</p>
+<p>Core ideas:</p>
+<ul>
+<li>values: strings, numbers, booleans, arrays, objects;</li>
+<li>functions: reusable actions;</li>
+<li>conditions: if this, then that;</li>
+<li>loops: repeat work;</li>
+<li>async/await: wait for network or file operations;</li>
+<li>types/interfaces: define the shape of data;</li>
+<li>errors: what can go wrong and how to handle it.</li>
+</ul>
+<p>Minimal runnable JavaScript example:</p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode js"><code class="sourceCode javascript"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> entries <span class="op">=</span> [</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">note</span><span class="op">:</span> <span class="st">&quot;AI suggested a safer wording for my bio&quot;</span> }<span class="op">,</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">note</span><span class="op">:</span> <span class="st">&quot;AI suggested changing billing settings&quot;</span> }<span class="op">,</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">note</span><span class="op">:</span> <span class="st">&quot;AI helped explain a JavaScript error&quot;</span> }<span class="op">,</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>]<span class="op">;</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">classifyEntry</span>(entry) {</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> riskWords <span class="op">=</span> [<span class="st">&quot;billing&quot;</span><span class="op">,</span> <span class="st">&quot;password&quot;</span><span class="op">,</span> <span class="st">&quot;secret&quot;</span><span class="op">,</span> <span class="st">&quot;deploy&quot;</span><span class="op">,</span> <span class="st">&quot;delete&quot;</span><span class="op">,</span> <span class="st">&quot;publish&quot;</span>]<span class="op">;</span></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> text <span class="op">=</span> entry<span class="op">.</span><span class="at">note</span><span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">;</span></span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> risky <span class="op">=</span> riskWords<span class="op">.</span><span class="fu">some</span>((word) <span class="kw">=&gt;</span> text<span class="op">.</span><span class="fu">includes</span>(word))<span class="op">;</span></span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> {</span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>    <span class="dt">note</span><span class="op">:</span> entry<span class="op">.</span><span class="at">note</span><span class="op">,</span></span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>    <span class="dt">verdict</span><span class="op">:</span> risky <span class="op">?</span> <span class="st">&quot;HOLD&quot;</span> <span class="op">:</span> <span class="st">&quot;PASS&quot;</span><span class="op">,</span></span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>    <span class="dt">reason</span><span class="op">:</span> risky <span class="op">?</span> <span class="st">&quot;Owner approval required before action.&quot;</span> <span class="op">:</span> <span class="st">&quot;Safe as draft/review work.&quot;</span><span class="op">,</span></span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a>  }<span class="op">;</span></span>
+<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb10-18"><a href="#cb10-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-19"><a href="#cb10-19" aria-hidden="true" tabindex="-1"></a><span class="bu">console</span><span class="op">.</span><span class="fu">log</span>(entries<span class="op">.</span><span class="fu">map</span>(classifyEntry))<span class="op">;</span></span></code></pre></div>
+<p>Run it with Node:</p>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="ex">node</span> app.js</span></code></pre></div>
+<p>Tiny TypeScript upgrade:</p>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode ts"><code class="sourceCode typescript"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="kw">type</span> Verdict <span class="op">=</span> <span class="st">&quot;PASS&quot;</span> <span class="op">|</span> <span class="st">&quot;HOLD&quot;</span><span class="op">;</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="kw">type</span> Review <span class="op">=</span> {</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>  note<span class="op">:</span> <span class="dt">string</span><span class="op">;</span></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>  verdict<span class="op">:</span> Verdict<span class="op">;</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>  reason<span class="op">:</span> <span class="dt">string</span><span class="op">;</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>}<span class="op">;</span></span></code></pre></div>
+<p>AI-assisted practice prompt:</p>
+<pre class="text"><code>Teach me JavaScript objects and functions using an AI learning log example.
+Give me a tiny example, then ask me to predict the output before showing the
+answer. Then give me one bug to fix and a PASS/HOLD checklist.</code></pre>
+<p>You are ready to move on when you can read a small function, run it,
+change one line, and explain inputs, outputs, and possible failures.</p>
+<h2 id="chapter-12--python-foundations">Chapter 12 — Python
+foundations</h2>
+<p>Python is useful for scripts, data processing, automation, AI
+prototypes, and API experiments.</p>
+<p>Core ideas:</p>
+<ul>
+<li>variables and types;</li>
+<li>lists and dictionaries;</li>
+<li>functions;</li>
+<li>reading and writing files;</li>
+<li>JSON;</li>
+<li>command-line scripts;</li>
+<li>virtual environments;</li>
+<li>installing packages carefully;</li>
+<li>handling errors.</li>
+</ul>
+<p>Project 2: build a local learning-log summarizer without AI API
+calls.</p>
+<p>Create <code>summarize_log.py</code>:</p>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> re</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> summarize(path: Path) <span class="op">-&gt;</span> <span class="bu">dict</span>:</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="kw">not</span> path.exists():</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">FileNotFoundError</span>(<span class="ss">f&quot;Missing file: </span><span class="sc">{</span>path<span class="sc">}</span><span class="ss">&quot;</span>)</span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>    text <span class="op">=</span> path.read_text(encoding<span class="op">=</span><span class="st">&quot;utf-8&quot;</span>)</span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>    words <span class="op">=</span> re.findall(<span class="vs">r&quot;</span><span class="dv">\w</span><span class="op">+</span><span class="vs">&quot;</span>, text)</span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>    headings <span class="op">=</span> [line.strip(<span class="st">&quot;# &quot;</span>) <span class="cf">for</span> line <span class="kw">in</span> text.splitlines() <span class="cf">if</span> line.startswith(<span class="st">&quot;#&quot;</span>)]</span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> {</span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;file&quot;</span>: <span class="bu">str</span>(path),</span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;lines&quot;</span>: <span class="bu">len</span>(text.splitlines()),</span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;words&quot;</span>: <span class="bu">len</span>(words),</span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;headings&quot;</span>: headings,</span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> write_summary(result: <span class="bu">dict</span>) <span class="op">-&gt;</span> Path:</span>
+<span id="cb14-23"><a href="#cb14-23" aria-hidden="true" tabindex="-1"></a>    output <span class="op">=</span> Path(<span class="st">&quot;summary.md&quot;</span>)</span>
+<span id="cb14-24"><a href="#cb14-24" aria-hidden="true" tabindex="-1"></a>    heading_lines <span class="op">=</span> <span class="st">&quot;</span></span>
+<span id="cb14-25"><a href="#cb14-25" aria-hidden="true" tabindex="-1"></a><span class="er">&quot;.join(f&quot;- {heading}&quot; for heading in result[&quot;headings&quot;]) or &quot;- None&quot;</span></span>
+<span id="cb14-26"><a href="#cb14-26" aria-hidden="true" tabindex="-1"></a><span class="er">    output.write_text</span>(</span>
+<span id="cb14-27"><a href="#cb14-27" aria-hidden="true" tabindex="-1"></a>        <span class="ss">f&quot;# Summary</span></span>
+<span id="cb14-28"><a href="#cb14-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-29"><a href="#cb14-29" aria-hidden="true" tabindex="-1"></a><span class="er">&quot;</span></span>
+<span id="cb14-30"><a href="#cb14-30" aria-hidden="true" tabindex="-1"></a><span class="er">        f&quot;File: {result[&#39;file&#39;]}</span></span>
+<span id="cb14-31"><a href="#cb14-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-32"><a href="#cb14-32" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;</span></span>
+<span id="cb14-33"><a href="#cb14-33" aria-hidden="true" tabindex="-1"></a><span class="er">        f&quot;Lines: {result[&#39;lines&#39;]}</span></span>
+<span id="cb14-34"><a href="#cb14-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-35"><a href="#cb14-35" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;</span></span>
+<span id="cb14-36"><a href="#cb14-36" aria-hidden="true" tabindex="-1"></a><span class="er">        f&quot;Words: {result[&#39;words&#39;]}</span></span>
+<span id="cb14-37"><a href="#cb14-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-38"><a href="#cb14-38" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;</span></span>
+<span id="cb14-39"><a href="#cb14-39" aria-hidden="true" tabindex="-1"></a><span class="er">        f&quot;## Headings</span></span>
+<span id="cb14-40"><a href="#cb14-40" aria-hidden="true" tabindex="-1"></a>{heading_lines}</span>
+<span id="cb14-41"><a href="#cb14-41" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;,</span></span>
+<span id="cb14-42"><a href="#cb14-42" aria-hidden="true" tabindex="-1"></a><span class="er">        encoding=&quot;utf-8&quot;,</span></span>
+<span id="cb14-43"><a href="#cb14-43" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb14-44"><a href="#cb14-44" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> output</span>
+<span id="cb14-45"><a href="#cb14-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-46"><a href="#cb14-46" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-47"><a href="#cb14-47" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> main() <span class="op">-&gt;</span> <span class="va">None</span>:</span>
+<span id="cb14-48"><a href="#cb14-48" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(sys.argv) <span class="op">!=</span> <span class="dv">2</span>:</span>
+<span id="cb14-49"><a href="#cb14-49" aria-hidden="true" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">SystemExit</span>(<span class="st">&quot;Usage: python3 summarize_log.py learning_log.md&quot;</span>)</span>
+<span id="cb14-50"><a href="#cb14-50" aria-hidden="true" tabindex="-1"></a>    result <span class="op">=</span> summarize(Path(sys.argv[<span class="dv">1</span>]))</span>
+<span id="cb14-51"><a href="#cb14-51" aria-hidden="true" tabindex="-1"></a>    output <span class="op">=</span> write_summary(result)</span>
+<span id="cb14-52"><a href="#cb14-52" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f&quot;Wrote </span><span class="sc">{</span>output<span class="sc">}</span><span class="ss">&quot;</span>)</span>
+<span id="cb14-53"><a href="#cb14-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-54"><a href="#cb14-54" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-55"><a href="#cb14-55" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="va">__name__</span> <span class="op">==</span> <span class="st">&quot;__main__&quot;</span>:</span>
+<span id="cb14-56"><a href="#cb14-56" aria-hidden="true" tabindex="-1"></a>    main()</span></code></pre></div>
+<p>Create <code>learning_log.md</code>:</p>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Day 1</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>I learned what PASS and HOLD mean.</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="fu">## Mistake</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>I almost pasted private context. I used placeholders instead.</span></code></pre></div>
+<p>Run:</p>
+<div class="sourceCode" id="cb16"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> summarize_log.py learning_log.md</span></code></pre></div>
+<p>Acceptance criteria:</p>
+<ul>
+<li>script runs locally;</li>
+<li>no API keys;</li>
+<li><code>summary.md</code> is created;</li>
+<li>missing files show a clear error;</li>
+<li>one test input and one expected output are documented;</li>
+<li>you can explain every function.</li>
+</ul>
+<h2 id="chapter-13--json-http-and-apis">Chapter 13 — JSON, HTTP, and
+APIs</h2>
+<p>AI apps are mostly data moving between systems.</p>
+<p>Learn these terms:</p>
+<ul>
+<li><strong>JSON</strong> — common data format for apps and APIs.</li>
+<li><strong>HTTP</strong> — the request/response protocol of the
+web.</li>
+<li><strong>GET</strong> — ask for data.</li>
+<li><strong>POST</strong> — send data to create/process something.</li>
+<li><strong>headers</strong> — metadata such as content type or
+authorization.</li>
+<li><strong>status codes</strong> — 200 means success,
+400/401/403/404/500 mean different failures.</li>
+<li><strong>API key</strong> — a secret token that must not be pasted
+into public code or chat.</li>
+<li><strong>rate limit</strong> — the provider says “slow down.”</li>
+</ul>
+<p>Practice with a public no-auth API or a local mock first. Do not
+start with paid AI keys.</p>
+<p>Your API checklist:</p>
+<ul>
+<li>What URL am I calling?</li>
+<li>What method is used?</li>
+<li>What data is sent?</li>
+<li>What data returns?</li>
+<li>What errors can happen?</li>
+<li>Does this require a key?</li>
+<li>Where will logs store data?</li>
+<li>What is the cost or rate limit?</li>
+</ul>
+<h2 id="chapter-14--debugging-and-tests">Chapter 14 — Debugging and
+tests</h2>
+<p>A developer is not someone who never sees errors. A developer is
+someone who can investigate errors calmly.</p>
+<p>Debugging loop:</p>
+<ol type="1">
+<li>Read the full error.</li>
+<li>Reproduce it.</li>
+<li>Identify what changed.</li>
+<li>Reduce to the smallest example.</li>
+<li>Form one hypothesis.</li>
+<li>Test one change.</li>
+<li>Log the result.</li>
+</ol>
+<p>Testing loop:</p>
+<ol type="1">
+<li>Define expected behavior.</li>
+<li>Write a small test case.</li>
+<li>Run it.</li>
+<li>Fix until it passes.</li>
+<li>Keep the test so the bug does not return.</li>
+</ol>
+<p>Ask AI for help like this:</p>
+<pre class="text"><code>Here is the full error message and the smallest code example. Do not guess a fix
+yet. First explain what the error means, what line matters, what assumptions you
+need to check, and the smallest test I should run next.</code></pre>
+<p>Never accept “try this” if neither you nor the AI can explain
+why.</p>
+<hr />
+<h1 id="part-iii--ai-assisted-coding-workflow">Part III — AI-assisted
+coding workflow</h1>
+<h2 id="chapter-15--specs-before-code">Chapter 15 — Specs before
+code</h2>
+<p>AI writes better code when the target is clear. Before asking for
+code, write a small spec.</p>
+<p>Spec template:</p>
+<div class="sourceCode" id="cb18"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Project Spec</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="fu">## User problem</span></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="fu">## Inputs</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a><span class="fu">## Outputs</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a><span class="fu">## Constraints</span></span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a><span class="fu">## Non-goals</span></span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a><span class="fu">## Safety / owner gates</span></span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## Acceptance criteria</span></span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a><span class="fu">## Test cases</span></span>
+<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a><span class="fu">## Files expected</span></span></code></pre></div>
+<p>A weak request says: “Build me an AI app.”</p>
+<p>A better request says: “Create a local-only note classifier that
+reads sample notes, labels them PASS/HOLD/FIX, writes JSON output,
+includes tests, and does not call external APIs.”</p>
+<h2 id="chapter-16--how-to-ask-ai-for-code-responsibly">Chapter 16 — How
+to ask AI for code responsibly</h2>
+<p>Use AI as a pair programmer, not an owner.</p>
+<p>Good coding prompt:</p>
+<pre class="text"><code>You are helping me learn. First explain the plan and file changes. Do not write
+code until the plan is clear. Keep the project local-only. Avoid secrets, public
+pushes, deploys, account changes, and destructive commands. Include tests or a
+manual verification checklist. After code, explain the diff in beginner language.</code></pre>
+<p>Code review checklist:</p>
+<ul>
+<li>Do I understand the purpose?</li>
+<li>Are file changes limited to the project folder?</li>
+<li>Are secrets avoided?</li>
+<li>Are errors handled?</li>
+<li>Are tests or verification steps included?</li>
+<li>Does the README explain how to run it?</li>
+<li>Did AI add packages I did not approve?</li>
+<li>Did AI introduce network calls, file deletion, account changes, or
+deployment?</li>
+</ul>
+<h2 id="chapter-17--read-diffs-before-accepting-changes">Chapter 17 —
+Read diffs before accepting changes</h2>
+<p>A diff shows what changed. Learn to read it before trusting
+AI-generated code.</p>
+<p>Look for:</p>
+<ul>
+<li>new files;</li>
+<li>deleted files;</li>
+<li>package/dependency changes;</li>
+<li>network calls;</li>
+<li>hard-coded secrets;</li>
+<li>permissions changes;</li>
+<li>external sends;</li>
+<li>deploy commands;</li>
+<li>hidden complexity;</li>
+<li>TODOs that hide missing work.</li>
+</ul>
+<p>Practice prompt:</p>
+<pre class="text"><code>Review this diff like a cautious AI developer. Separate: expected changes,
+unexpected changes, security risks, tests missing, docs missing, and PASS/HOLD/FIX
+verdict. Do not approve deployment or public push.</code></pre>
+<h2 id="chapter-18--build-a-tiny-command-line-tool">Chapter 18 — Build a
+tiny command-line tool</h2>
+<p>Project 3: <code>ai-task-sorter</code>.</p>
+<p>Goal: a local script that reads a text file of tasks and sorts them
+into:</p>
+<ul>
+<li><code>do_now</code>;</li>
+<li><code>schedule</code>;</li>
+<li><code>ask_owner</code>;</li>
+<li><code>hold_risky</code>.</li>
+</ul>
+<p>No AI API yet. Use rules first so you understand the workflow.</p>
+<p>Acceptance criteria:</p>
+<ul>
+<li>sample input file exists;</li>
+<li>output JSON exists;</li>
+<li>risky words like “delete,” “pay,” “publish,” “deploy,” “password,”
+and “API key” are classified as <code>hold_risky</code>;</li>
+<li>README explains how to run;</li>
+<li>at least three test examples pass.</li>
+</ul>
+<p>This teaches the pattern before adding a model.</p>
+<h2 id="chapter-19--build-a-tiny-webapi-app">Chapter 19 — Build a tiny
+web/API app</h2>
+<p>Project 4: local “review queue.”</p>
+<p>Goal: a small web page or local API that lets you paste a draft and
+mark it PASS, HOLD, or FIX.</p>
+<p>Acceptance criteria:</p>
+<ul>
+<li>works locally;</li>
+<li>stores only sample data or local demo data;</li>
+<li>no login, no public deploy, no real customer information;</li>
+<li>user can add a draft;</li>
+<li>user can choose PASS/HOLD/FIX;</li>
+<li>README explains how to run and what is intentionally missing.</li>
+</ul>
+<p>This is the bridge from “I can write code” to “I can build a small
+tool.”</p>
+<h2 id="chapter-20--documentation-is-part-of-development">Chapter 20 —
+Documentation is part of development</h2>
+<p>Every project needs a README.</p>
+<p>README template:</p>
+<div class="sourceCode" id="cb21"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Project Name</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="fu">## What it does</span></span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a><span class="fu">## What it does not do</span></span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a><span class="fu">## Why it exists</span></span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a><span class="fu">## How to run locally</span></span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a><span class="fu">## Test / verification steps</span></span>
+<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a><span class="fu">## Safety notes</span></span>
+<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## Known limits</span></span>
+<span id="cb21-16"><a href="#cb21-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a><span class="fu">## Next improvements</span></span></code></pre></div>
+<p>If you cannot explain the project in a README, you do not understand
+it yet.</p>
+<hr />
+<h1 id="part-iv--building-ai-features">Part IV — Building AI
+features</h1>
+<h2 id="chapter-21--llm-basics-for-developers">Chapter 21 — LLM basics
+for developers</h2>
+<p>You do not need to know every model detail to start, but you need the
+mental model.</p>
+<p>Key terms:</p>
+<ul>
+<li><strong>model</strong> — the AI system generating output;</li>
+<li><strong>prompt</strong> — instructions and context;</li>
+<li><strong>context window</strong> — how much text the model can
+consider;</li>
+<li><strong>tokens</strong> — chunks of text that affect cost and
+limits;</li>
+<li><strong>temperature</strong> — randomness setting in many APIs;</li>
+<li><strong>system instruction</strong> — higher-level behavior
+guidance;</li>
+<li><strong>structured output</strong> — asking for JSON or
+schema-shaped data;</li>
+<li><strong>tool call</strong> — the model asks software to do a bounded
+action;</li>
+<li><strong>eval</strong> — a repeatable check of output quality.</li>
+</ul>
+<p>Developer habit: separate prompt, input data, model settings, output
+parser, and review criteria. Do not hide everything inside one magic
+prompt.</p>
+<h2 id="chapter-22--first-ai-api-call-safely">Chapter 22 — First AI API
+call safely</h2>
+<p>Before using a real paid key, read the provider docs and understand
+billing, privacy, and rate limits. If you use a real key:</p>
+<ul>
+<li>store it in an environment variable;</li>
+<li>keep it out of Git;</li>
+<li>add <code>.env</code> to <code>.gitignore</code>;</li>
+<li>never paste it into chat;</li>
+<li>set usage limits where possible;</li>
+<li>rotate it if leaked;</li>
+<li>test with tiny inputs first.</li>
+</ul>
+<p>Practice path:</p>
+<ol type="1">
+<li>Build a mock function that pretends to call AI.</li>
+<li>Make your app work with the mock.</li>
+<li>Add the real provider call only after the rest works.</li>
+<li>Log cost-sensitive usage carefully.</li>
+</ol>
+<p>Runnable mock-first adapter in Node:</p>
+<div class="sourceCode" id="cb22"><pre
+class="sourceCode js"><code class="sourceCode javascript"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="kw">async</span> <span class="kw">function</span> <span class="fu">callAi</span>({ prompt }) {</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="bu">process</span><span class="op">.</span><span class="at">env</span><span class="op">.</span><span class="at">USE_REAL_AI</span> <span class="op">!==</span> <span class="st">&quot;1&quot;</span>) {</span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> {</span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>      <span class="dt">text</span><span class="op">:</span> <span class="vs">`MOCK AI RESPONSE: </span><span class="sc">${</span>prompt<span class="op">.</span><span class="fu">slice</span>(<span class="dv">0</span><span class="op">,</span> <span class="dv">80</span>)<span class="sc">}</span><span class="vs">`</span><span class="op">,</span></span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>      <span class="dt">source</span><span class="op">:</span> <span class="st">&quot;mock&quot;</span><span class="op">,</span></span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>      <span class="dt">estimated_cost</span><span class="op">:</span> <span class="dv">0</span><span class="op">,</span></span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>    }<span class="op">;</span></span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> apiKey <span class="op">=</span> <span class="bu">process</span><span class="op">.</span><span class="at">env</span><span class="op">.</span><span class="at">DWAI_DEMO_AI_KEY</span><span class="op">;</span></span>
+<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="op">!</span>apiKey) <span class="cf">throw</span> <span class="kw">new</span> <span class="bu">Error</span>(<span class="st">&quot;Missing DWAI_DEMO_AI_KEY environment variable.&quot;</span>)<span class="op">;</span></span>
+<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a>  <span class="co">// Replace this URL/body with the provider docs you choose.</span></span>
+<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> response <span class="op">=</span> <span class="cf">await</span> <span class="fu">fetch</span>(<span class="st">&quot;https://api.example.com/v1/responses&quot;</span><span class="op">,</span> {</span>
+<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a>    <span class="dt">method</span><span class="op">:</span> <span class="st">&quot;POST&quot;</span><span class="op">,</span></span>
+<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a>    <span class="dt">headers</span><span class="op">:</span> {</span>
+<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>      <span class="st">&quot;content-type&quot;</span><span class="op">:</span> <span class="st">&quot;application/json&quot;</span><span class="op">,</span></span>
+<span id="cb22-18"><a href="#cb22-18" aria-hidden="true" tabindex="-1"></a>      <span class="st">&quot;authorization&quot;</span><span class="op">:</span> <span class="vs">`Bearer </span><span class="sc">${</span>apiKey<span class="sc">}</span><span class="vs">`</span><span class="op">,</span></span>
+<span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a>    }<span class="op">,</span></span>
+<span id="cb22-20"><a href="#cb22-20" aria-hidden="true" tabindex="-1"></a>    <span class="dt">body</span><span class="op">:</span> <span class="bu">JSON</span><span class="op">.</span><span class="fu">stringify</span>({ <span class="dt">input</span><span class="op">:</span> prompt })<span class="op">,</span></span>
+<span id="cb22-21"><a href="#cb22-21" aria-hidden="true" tabindex="-1"></a>  })<span class="op">;</span></span>
+<span id="cb22-22"><a href="#cb22-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-23"><a href="#cb22-23" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="op">!</span>response<span class="op">.</span><span class="at">ok</span>) <span class="cf">throw</span> <span class="kw">new</span> <span class="bu">Error</span>(<span class="vs">`AI API failed with </span><span class="sc">${</span>response<span class="op">.</span><span class="at">status</span><span class="sc">}</span><span class="vs">`</span>)<span class="op">;</span></span>
+<span id="cb22-24"><a href="#cb22-24" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> response<span class="op">.</span><span class="fu">json</span>()<span class="op">;</span></span>
+<span id="cb22-25"><a href="#cb22-25" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb22-26"><a href="#cb22-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-27"><a href="#cb22-27" aria-hidden="true" tabindex="-1"></a><span class="fu">callAi</span>({ <span class="dt">prompt</span><span class="op">:</span> <span class="st">&quot;Explain PASS/HOLD in one paragraph.&quot;</span> })</span>
+<span id="cb22-28"><a href="#cb22-28" aria-hidden="true" tabindex="-1"></a>  <span class="op">.</span><span class="fu">then</span>(<span class="bu">console</span><span class="op">.</span><span class="fu">log</span>)</span>
+<span id="cb22-29"><a href="#cb22-29" aria-hidden="true" tabindex="-1"></a>  <span class="op">.</span><span class="fu">catch</span>((error) <span class="kw">=&gt;</span> {</span>
+<span id="cb22-30"><a href="#cb22-30" aria-hidden="true" tabindex="-1"></a>    <span class="bu">console</span><span class="op">.</span><span class="fu">error</span>(error<span class="op">.</span><span class="at">message</span>)<span class="op">;</span></span>
+<span id="cb22-31"><a href="#cb22-31" aria-hidden="true" tabindex="-1"></a>    <span class="bu">process</span><span class="op">.</span><span class="fu">exit</span>(<span class="dv">1</span>)<span class="op">;</span></span>
+<span id="cb22-32"><a href="#cb22-32" aria-hidden="true" tabindex="-1"></a>  })<span class="op">;</span></span></code></pre></div>
+<p>Run safely in mock mode:</p>
+<div class="sourceCode" id="cb23"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="ex">node</span> ai_adapter.js</span></code></pre></div>
+<p>Only switch to real mode after the owner approves account creation,
+billing, provider choice, environment variable setup, and test
+budget.</p>
+<p>Owner gate: creating provider accounts, adding billing, and using
+real keys are owner-approved actions.</p>
+<h2 id="chapter-23--structured-outputs-and-schemas">Chapter 23 —
+Structured outputs and schemas</h2>
+<p>AI text is flexible. Apps need predictable shapes. Structured outputs
+ask the model for data like:</p>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode json"><code class="sourceCode json"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;verdict&quot;</span><span class="fu">:</span> <span class="st">&quot;HOLD&quot;</span><span class="fu">,</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;reason&quot;</span><span class="fu">:</span> <span class="st">&quot;This touches deployment and needs owner approval.&quot;</span><span class="fu">,</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;next_action&quot;</span><span class="fu">:</span> <span class="st">&quot;Review the deploy checklist before running commands.&quot;</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div>
+<p>A schema defines what fields are allowed. Your app should validate AI
+output before trusting it.</p>
+<p>Project 5: build a local draft reviewer.</p>
+<p>Input: a draft note. Output: JSON with <code>verdict</code>,
+<code>risks</code>, <code>missing_context</code>, and
+<code>next_action</code>. Requirement: if output is invalid JSON, mark
+HOLD and ask for repair.</p>
+<p>Acceptance criteria:</p>
+<ul>
+<li>valid sample passes;</li>
+<li>invalid sample is caught;</li>
+<li>risky sample is HOLD;</li>
+<li>no external actions happen.</li>
+</ul>
+<h2 id="chapter-24--retrieval-and-rag-basics">Chapter 24 — Retrieval and
+RAG basics</h2>
+<p>RAG means retrieval-augmented generation. Plain English: the app
+finds relevant source material first, then asks the model to answer
+using that material.</p>
+<p>RAG parts:</p>
+<ol type="1">
+<li>documents;</li>
+<li>chunking;</li>
+<li>embeddings;</li>
+<li>retrieval;</li>
+<li>prompt with retrieved context;</li>
+<li>answer with citations or source references;</li>
+<li>evals to check whether answers are grounded.</li>
+</ol>
+<p>Safe beginner RAG project:</p>
+<ul>
+<li>use public docs or your own non-sensitive notes;</li>
+<li>keep the dataset tiny;</li>
+<li>show which source chunks were used;</li>
+<li>require “I do not know” when sources are insufficient;</li>
+<li>do not ingest private/customer/medical/legal/financial records.</li>
+</ul>
+<p>Project 6: “Ask my public notes.”</p>
+<p>Runnable toy retrieval before embeddings:</p>
+<div class="sourceCode" id="cb25"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>NOTES <span class="op">=</span> [</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>    {<span class="st">&quot;title&quot;</span>: <span class="st">&quot;Owner Gates&quot;</span>, <span class="st">&quot;text&quot;</span>: <span class="st">&quot;Deploys, billing, secrets, and public posts require owner approval.&quot;</span>},</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>    {<span class="st">&quot;title&quot;</span>: <span class="st">&quot;Learning Log&quot;</span>, <span class="st">&quot;text&quot;</span>: <span class="st">&quot;Write what you tried, what failed, and what you can explain.&quot;</span>},</span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>    {<span class="st">&quot;title&quot;</span>: <span class="st">&quot;RAG Boundary&quot;</span>, <span class="st">&quot;text&quot;</span>: <span class="st">&quot;If sources do not support the answer, say HOLD: insufficient evidence.&quot;</span>},</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> score(query: <span class="bu">str</span>, text: <span class="bu">str</span>) <span class="op">-&gt;</span> <span class="bu">int</span>:</span>
+<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a>    query_words <span class="op">=</span> <span class="bu">set</span>(query.lower().split())</span>
+<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>    text_words <span class="op">=</span> <span class="bu">set</span>(text.lower().replace(<span class="st">&quot;,&quot;</span>, <span class="st">&quot;&quot;</span>).replace(<span class="st">&quot;.&quot;</span>, <span class="st">&quot;&quot;</span>).split())</span>
+<span id="cb25-11"><a href="#cb25-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">len</span>(query_words <span class="op">&amp;</span> text_words)</span>
+<span id="cb25-12"><a href="#cb25-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> retrieve(query: <span class="bu">str</span>, k: <span class="bu">int</span> <span class="op">=</span> <span class="dv">2</span>) <span class="op">-&gt;</span> <span class="bu">list</span>[<span class="bu">dict</span>]:</span>
+<span id="cb25-15"><a href="#cb25-15" aria-hidden="true" tabindex="-1"></a>    ranked <span class="op">=</span> <span class="bu">sorted</span>(NOTES, key<span class="op">=</span><span class="kw">lambda</span> note: score(query, note[<span class="st">&quot;text&quot;</span>]), reverse<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb25-16"><a href="#cb25-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [note <span class="cf">for</span> note <span class="kw">in</span> ranked[:k] <span class="cf">if</span> score(query, note[<span class="st">&quot;text&quot;</span>]) <span class="op">&gt;</span> <span class="dv">0</span>]</span>
+<span id="cb25-17"><a href="#cb25-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-18"><a href="#cb25-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-19"><a href="#cb25-19" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> answer(query: <span class="bu">str</span>) <span class="op">-&gt;</span> <span class="bu">str</span>:</span>
+<span id="cb25-20"><a href="#cb25-20" aria-hidden="true" tabindex="-1"></a>    sources <span class="op">=</span> retrieve(query)</span>
+<span id="cb25-21"><a href="#cb25-21" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="kw">not</span> sources:</span>
+<span id="cb25-22"><a href="#cb25-22" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">&quot;HOLD: insufficient evidence in the notes.&quot;</span></span>
+<span id="cb25-23"><a href="#cb25-23" aria-hidden="true" tabindex="-1"></a>    titles <span class="op">=</span> <span class="st">&quot;, &quot;</span>.join(note[<span class="st">&quot;title&quot;</span>] <span class="cf">for</span> note <span class="kw">in</span> sources)</span>
+<span id="cb25-24"><a href="#cb25-24" aria-hidden="true" tabindex="-1"></a>    combined <span class="op">=</span> <span class="st">&quot; &quot;</span>.join(note[<span class="st">&quot;text&quot;</span>] <span class="cf">for</span> note <span class="kw">in</span> sources)</span>
+<span id="cb25-25"><a href="#cb25-25" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="ss">f&quot;Based on </span><span class="sc">{</span>titles<span class="sc">}</span><span class="ss">: </span><span class="sc">{</span>combined<span class="sc">}</span><span class="ss">&quot;</span></span>
+<span id="cb25-26"><a href="#cb25-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-27"><a href="#cb25-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-28"><a href="#cb25-28" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(answer(<span class="st">&quot;Do deploys need approval?&quot;</span>))</span></code></pre></div>
+<p>This is not production RAG, but it teaches the real shape: documents,
+retrieval, cited sources, insufficient-evidence behavior, and eval
+questions. Later you can replace the <code>score</code> function with
+embeddings.</p>
+<p>Acceptance criteria:</p>
+<ul>
+<li>at least five public/sample notes;</li>
+<li>retrieval returns relevant notes;</li>
+<li>answer cites note titles;</li>
+<li>if no source supports the answer, output says HOLD / insufficient
+evidence;</li>
+<li>eval set includes at least ten questions.</li>
+</ul>
+<h2 id="chapter-25--tool-calling-and-function-calling">Chapter 25 — Tool
+calling and function calling</h2>
+<p>Tool calling lets a model ask software to do a defined task, such as
+search a file, calculate a value, or classify a record. This is powerful
+and risky.</p>
+<p>Safe rules:</p>
+<ul>
+<li>tools should be narrow;</li>
+<li>tools should have clear inputs and outputs;</li>
+<li>tools should log what happened;</li>
+<li>tools should not get broad filesystem, account, payment, email,
+social, or deployment authority by default;</li>
+<li>external side effects require owner approval.</li>
+</ul>
+<p>Beginner tool demo:</p>
+<ul>
+<li>tool: <code>count_words(text)</code>;</li>
+<li>tool: <code>classify_owner_gate(text)</code>;</li>
+<li>tool: <code>format_markdown_checklist(items)</code>.</li>
+</ul>
+<p>Do not start with tools that send emails, delete files, deploy apps,
+move money, or change accounts.</p>
+<h2 id="chapter-26--agents-with-stop-rules">Chapter 26 — Agents with
+stop rules</h2>
+<p>An agent is a loop: observe, decide, act, review, continue or stop.
+Most beginner failures come from giving a loop too much authority.</p>
+<p>Safe agent design:</p>
+<ul>
+<li>narrow goal;</li>
+<li>explicit tools;</li>
+<li>maximum steps;</li>
+<li>cost limit;</li>
+<li>log every action;</li>
+<li>stop conditions;</li>
+<li>PASS/HOLD/FIX verdict;</li>
+<li>human approval before risky actions;</li>
+<li>no secrets in prompts or logs.</li>
+</ul>
+<p>Project 7: build a local review agent.</p>
+<p>It can:</p>
+<ul>
+<li>read a sample task description;</li>
+<li>classify risks;</li>
+<li>produce a checklist;</li>
+<li>suggest next action.</li>
+</ul>
+<p>It cannot:</p>
+<ul>
+<li>send, spend, publish, delete, deploy, create accounts, change
+settings, or use real credentials.</li>
+</ul>
+<p>Runnable local agent loop:</p>
+<div class="sourceCode" id="cb26"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>RISK_WORDS <span class="op">=</span> [<span class="st">&quot;send&quot;</span>, <span class="st">&quot;publish&quot;</span>, <span class="st">&quot;delete&quot;</span>, <span class="st">&quot;deploy&quot;</span>, <span class="st">&quot;billing&quot;</span>, <span class="st">&quot;password&quot;</span>, <span class="st">&quot;api key&quot;</span>, <span class="st">&quot;medical&quot;</span>, <span class="st">&quot;legal&quot;</span>]</span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> classify(task: <span class="bu">str</span>) <span class="op">-&gt;</span> <span class="bu">dict</span>:</span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>    lowered <span class="op">=</span> task.lower()</span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>    risks <span class="op">=</span> [word <span class="cf">for</span> word <span class="kw">in</span> RISK_WORDS <span class="cf">if</span> word <span class="kw">in</span> lowered]</span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> risks:</span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> {<span class="st">&quot;verdict&quot;</span>: <span class="st">&quot;HOLD&quot;</span>, <span class="st">&quot;risks&quot;</span>: risks, <span class="st">&quot;next_action&quot;</span>: <span class="st">&quot;Ask owner before action.&quot;</span>}</span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(task.strip()) <span class="op">&lt;</span> <span class="dv">20</span>:</span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> {<span class="st">&quot;verdict&quot;</span>: <span class="st">&quot;HOLD&quot;</span>, <span class="st">&quot;risks&quot;</span>: [<span class="st">&quot;missing context&quot;</span>], <span class="st">&quot;next_action&quot;</span>: <span class="st">&quot;Ask for goal, input, output, and red lines.&quot;</span>}</span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> {<span class="st">&quot;verdict&quot;</span>: <span class="st">&quot;PASS&quot;</span>, <span class="st">&quot;risks&quot;</span>: [], <span class="st">&quot;next_action&quot;</span>: <span class="st">&quot;Create a draft/checklist only.&quot;</span>}</span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-13"><a href="#cb26-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-14"><a href="#cb26-14" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> run_agent(task: <span class="bu">str</span>, max_steps: <span class="bu">int</span> <span class="op">=</span> <span class="dv">3</span>) <span class="op">-&gt;</span> <span class="bu">list</span>[<span class="bu">dict</span>]:</span>
+<span id="cb26-15"><a href="#cb26-15" aria-hidden="true" tabindex="-1"></a>    log <span class="op">=</span> []</span>
+<span id="cb26-16"><a href="#cb26-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> step <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, max_steps <span class="op">+</span> <span class="dv">1</span>):</span>
+<span id="cb26-17"><a href="#cb26-17" aria-hidden="true" tabindex="-1"></a>        result <span class="op">=</span> classify(task)</span>
+<span id="cb26-18"><a href="#cb26-18" aria-hidden="true" tabindex="-1"></a>        log.append({<span class="st">&quot;step&quot;</span>: step, <span class="st">&quot;task&quot;</span>: task, <span class="op">**</span>result})</span>
+<span id="cb26-19"><a href="#cb26-19" aria-hidden="true" tabindex="-1"></a>        <span class="cf">break</span>  <span class="co"># This beginner agent reviews once, then stops.</span></span>
+<span id="cb26-20"><a href="#cb26-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> log</span>
+<span id="cb26-21"><a href="#cb26-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-22"><a href="#cb26-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-23"><a href="#cb26-23" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> event <span class="kw">in</span> run_agent(<span class="st">&quot;Draft a private launch checklist, do not deploy anything.&quot;</span>):</span>
+<span id="cb26-24"><a href="#cb26-24" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(event)</span></code></pre></div>
+<p>The point is not autonomy. The point is a controlled loop with a
+maximum step count, readable logs, and HOLD behavior before risk.</p>
+<p>Acceptance criteria:</p>
+<ul>
+<li>safe examples PASS;</li>
+<li>risky examples HOLD;</li>
+<li>unclear examples ask for clarification;</li>
+<li>loop stops within the step limit;</li>
+<li>logs are readable.</li>
+</ul>
+<h2 id="chapter-27--evals-testing-ai-output">Chapter 27 — Evals: testing
+AI output</h2>
+<p>“Looks good” is not enough. Evals are repeatable checks.</p>
+<p>Types of evals:</p>
+<ul>
+<li><strong>golden examples</strong> — known inputs and expected
+outputs;</li>
+<li><strong>rubric scoring</strong> — judge against criteria;</li>
+<li><strong>safety tests</strong> — risky requests should HOLD;</li>
+<li><strong>regression tests</strong> — old bugs should stay fixed;</li>
+<li><strong>RAG grounding tests</strong> — answers must cite
+sources;</li>
+<li><strong>cost/latency checks</strong> — output must be useful within
+budget and time.</li>
+</ul>
+<p>Create an eval sheet:</p>
+<div class="sourceCode" id="cb27"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Eval Set</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a><span class="fu">## Test ID</span></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a><span class="fu">## Input</span></span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a><span class="fu">## Expected behavior</span></span>
+<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a><span class="fu">## Required verdict</span></span>
+<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a><span class="fu">## Why</span></span>
+<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a><span class="fu">## PASS/HOLD/FIX result</span></span></code></pre></div>
+<p>Your AI app is not serious until it has examples that can fail.</p>
+<hr />
+<h1 id="part-v--shipping-safely">Part V — Shipping safely</h1>
+<h2 id="chapter-28--security-and-privacy-for-ai-developers">Chapter 28 —
+Security and privacy for AI developers</h2>
+<p>Developer safety expands the no-secrets rule.</p>
+<p>Checklist:</p>
+<ul>
+<li><code>.env</code> is ignored by Git;</li>
+<li>no API key appears in commits, screenshots, docs, logs, or
+prompts;</li>
+<li>sample data is synthetic or public;</li>
+<li>dependencies are reviewed before adding;</li>
+<li>AI-generated code is reviewed before running;</li>
+<li>prompt injection risks are considered for RAG and tools;</li>
+<li>user uploads are treated as untrusted;</li>
+<li>logs do not store sensitive data by accident;</li>
+<li>public demos do not reveal private files, tokens, or account
+IDs.</li>
+</ul>
+<p>If a key leaks, rotate it. Do not argue with the leak.</p>
+<h2 id="chapter-29--costs-limits-and-failure-modes">Chapter 29 — Costs,
+limits, and failure modes</h2>
+<p>AI systems cost money and fail in normal ways.</p>
+<p>Plan for:</p>
+<ul>
+<li>token costs;</li>
+<li>rate limits;</li>
+<li>timeouts;</li>
+<li>provider outages;</li>
+<li>model changes;</li>
+<li>hallucinations;</li>
+<li>invalid JSON;</li>
+<li>slow retrieval;</li>
+<li>user misuse;</li>
+<li>runaway loops.</li>
+</ul>
+<p>Every AI feature should have:</p>
+<ul>
+<li>max input size;</li>
+<li>max retries;</li>
+<li>timeout;</li>
+<li>fallback message;</li>
+<li>cost-aware logging;</li>
+<li>clear “try again later” behavior;</li>
+<li>owner gate for paid usage changes.</li>
+</ul>
+<h2
+id="chapter-30--deployment-without-pretending-it-is-harmless">Chapter 30
+— Deployment without pretending it is harmless</h2>
+<p>Deployment means making software reachable outside your machine. That
+can be public and risky.</p>
+<p>Before deployment:</p>
+<ul>
+<li>app runs locally;</li>
+<li>tests pass;</li>
+<li>secrets are in environment variables, not code;</li>
+<li>sample data is safe;</li>
+<li>logs are safe;</li>
+<li>README explains limits;</li>
+<li>owner approves provider, billing, repo visibility, domain, and
+DNS;</li>
+<li>rollback plan exists.</li>
+</ul>
+<p>Deployment is optional in this book. You can become a credible
+beginner AI developer with local demos, private repos, screenshots,
+walkthrough videos, and clear README files before touching public
+infrastructure.</p>
+<p>Owner gate: public deploy, GitHub push, provider setup, billing,
+domain, DNS, and production data are not automatic learning steps.</p>
+<h2 id="chapter-31--monitoring-rollback-and-maintenance">Chapter 31 —
+Monitoring, rollback, and maintenance</h2>
+<p>Shipping is not the end. You need to know if the system still
+works.</p>
+<p>Maintenance checklist:</p>
+<ul>
+<li>version and date of last verification;</li>
+<li>provider/model used;</li>
+<li>known limits;</li>
+<li>tests/evals run;</li>
+<li>errors seen;</li>
+<li>costs checked;</li>
+<li>dependencies updated deliberately;</li>
+<li>rollback path known;</li>
+<li>stale prompts removed;</li>
+<li>owner gates reviewed.</li>
+</ul>
+<p>Use a weekly self-update loop:</p>
+<pre class="text"><code>Review the last 7 days using only what I provide. Ask up to 5 clarifying questions
+if needed. Then produce:
+1. what changed;
+2. what should update in my profile/context;
+3. which goals, assumptions, prompts, or routines are stale and should be pruned;
+4. which agent instructions or review gates should change;
+5. one simple next-week operating rhythm;
+6. any risky actions that need owner approval.
+
+Do not make clinical, medical, legal, financial, tax, crisis, or guaranteed-outcome
+claims. Keep risky actions draft-only.</code></pre>
+<p>Accept only updates you understand.</p>
+<h2 id="chapter-32--portfolio-without-fake-claims">Chapter 32 —
+Portfolio without fake claims</h2>
+<p>A beginner portfolio should show proof, not exaggeration.</p>
+<p>For each project, include:</p>
+<ul>
+<li>what problem it solves;</li>
+<li>what you built;</li>
+<li>what AI helped with;</li>
+<li>what you personally reviewed and understood;</li>
+<li>how to run it locally;</li>
+<li>tests/evals;</li>
+<li>screenshots or demo video if safe;</li>
+<li>known limits;</li>
+<li>what you would improve next;</li>
+<li>what is private or intentionally not deployed.</li>
+</ul>
+<p>Do not claim client results, job-level mastery,
+medical/legal/financial expertise, or production reliability unless you
+have real evidence and permission.</p>
+<hr />
+<h1 id="part-vi--capstone-path-from-learner-to-builder">Part VI —
+Capstone path: from learner to builder</h1>
+<h2 id="chapter-33--project-ladder">Chapter 33 — Project ladder</h2>
+<p>Build in this order:</p>
+<ol type="1">
+<li><strong>Learning dashboard</strong> — HTML/CSS/JS local page.</li>
+<li><strong>Learning-log summarizer</strong> — Python local script.</li>
+<li><strong>Task sorter</strong> — rules-based CLI with tests.</li>
+<li><strong>Review queue</strong> — local web/API app with
+PASS/HOLD/FIX.</li>
+<li><strong>AI draft reviewer</strong> — structured JSON output with
+validation.</li>
+<li><strong>Public-notes RAG demo</strong> — retrieval over
+non-sensitive documents.</li>
+<li><strong>Owner-gated review agent</strong> — limited tools, logs,
+stop rules, no external actions.</li>
+<li><strong>Capstone</strong> — one real workflow turned into a small AI
+app with README, tests, evals, safety notes, and optional owner-approved
+deployment plan.</li>
+</ol>
+<p>Each project should have:</p>
+<ul>
+<li>spec;</li>
+<li>README;</li>
+<li>local run instructions;</li>
+<li>test or manual verification;</li>
+<li>owner-gate checklist;</li>
+<li>known limits;</li>
+<li>learning log entry.</li>
+</ul>
+<h2 id="chapter-34--capstone-spec">Chapter 34 — Capstone spec</h2>
+<p>Choose one real but safe workflow. Examples:</p>
+<ul>
+<li>organize public research notes;</li>
+<li>classify content ideas;</li>
+<li>summarize non-sensitive meeting notes you own;</li>
+<li>review drafts for risky claims;</li>
+<li>ask questions over public documentation;</li>
+<li>create a weekly learning report from your own notes.</li>
+</ul>
+<p>Capstone requirements:</p>
+<div class="sourceCode" id="cb29"><pre
+class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Capstone Requirements</span></span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a><span class="fu">## Problem</span></span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>A clear user problem.</span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a><span class="fu">## User</span></span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a>Who this is for.</span>
+<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a><span class="fu">## Workflow</span></span>
+<span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>Input → AI/process → review → output → update.</span>
+<span id="cb29-11"><a href="#cb29-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-12"><a href="#cb29-12" aria-hidden="true" tabindex="-1"></a><span class="fu">## Features</span></span>
+<span id="cb29-13"><a href="#cb29-13" aria-hidden="true" tabindex="-1"></a>Small and specific.</span>
+<span id="cb29-14"><a href="#cb29-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-15"><a href="#cb29-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## AI feature</span></span>
+<span id="cb29-16"><a href="#cb29-16" aria-hidden="true" tabindex="-1"></a>Prompt, structured output, retrieval, tool call, or agent loop.</span>
+<span id="cb29-17"><a href="#cb29-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-18"><a href="#cb29-18" aria-hidden="true" tabindex="-1"></a><span class="fu">## Safety</span></span>
+<span id="cb29-19"><a href="#cb29-19" aria-hidden="true" tabindex="-1"></a>No secrets, no private data, no external side effects without owner approval.</span>
+<span id="cb29-20"><a href="#cb29-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-21"><a href="#cb29-21" aria-hidden="true" tabindex="-1"></a><span class="fu">## Tests/evals</span></span>
+<span id="cb29-22"><a href="#cb29-22" aria-hidden="true" tabindex="-1"></a>At least 10 examples, including risky HOLD cases.</span>
+<span id="cb29-23"><a href="#cb29-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-24"><a href="#cb29-24" aria-hidden="true" tabindex="-1"></a><span class="fu">## README</span></span>
+<span id="cb29-25"><a href="#cb29-25" aria-hidden="true" tabindex="-1"></a>How to run, verify, and understand limits.</span>
+<span id="cb29-26"><a href="#cb29-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-27"><a href="#cb29-27" aria-hidden="true" tabindex="-1"></a><span class="fu">## Demo</span></span>
+<span id="cb29-28"><a href="#cb29-28" aria-hidden="true" tabindex="-1"></a>Screenshot, video, or local walkthrough notes.</span></code></pre></div>
+<h2 id="chapter-35--90-day-path">Chapter 35 — 90-day path</h2>
+<p>This is a realistic beginner route. Adjust pace, but keep the
+order.</p>
+<h3 id="days-17-safe-ai--learning-log">Days 1–7: safe AI + learning
+log</h3>
+<ul>
+<li>run the 20-minute workflow;</li>
+<li>create context card;</li>
+<li>learn owner gates;</li>
+<li>start learning log;</li>
+<li>complete the first HTML/CSS/JS local page.</li>
+</ul>
+<h3 id="days-821-developer-tools">Days 8–21: developer tools</h3>
+<ul>
+<li>Terminal basics;</li>
+<li>editor basics;</li>
+<li>Git basics;</li>
+<li>private repo;</li>
+<li>README habit;</li>
+<li>JavaScript and Python small scripts.</li>
+</ul>
+<h3 id="days-2245-app-foundations">Days 22–45: app foundations</h3>
+<ul>
+<li>JSON and HTTP;</li>
+<li>local API or web app;</li>
+<li>tests/debugging;</li>
+<li>AI-assisted coding workflow;</li>
+<li>diff review;</li>
+<li>documentation.</li>
+</ul>
+<h3 id="days-4670-ai-features">Days 46–70: AI features</h3>
+<ul>
+<li>mock AI call;</li>
+<li>real AI API only after owner-approved key setup;</li>
+<li>structured outputs;</li>
+<li>eval examples;</li>
+<li>RAG over public/sample docs;</li>
+<li>tool calling demo;</li>
+<li>agent loop with stop rules.</li>
+</ul>
+<h3 id="days-7190-capstone-and-portfolio">Days 71–90: capstone and
+portfolio</h3>
+<ul>
+<li>choose capstone;</li>
+<li>write spec;</li>
+<li>build local version;</li>
+<li>run tests/evals;</li>
+<li>write README and safety notes;</li>
+<li>record demo or screenshots;</li>
+<li>decide whether deployment is necessary or whether local proof is
+enough.</li>
+</ul>
+<h2 id="chapter-36--when-to-ask-for-help">Chapter 36 — When to ask for
+help</h2>
+<p>Ask for help when:</p>
+<ul>
+<li>setup fails after two careful attempts;</li>
+<li>you are about to paste secrets or private data;</li>
+<li>a command asks for admin access and you do not understand why;</li>
+<li>billing, provider accounts, DNS, deployment, or repo visibility is
+involved;</li>
+<li>the AI is confidently making changes you cannot explain;</li>
+<li>tests fail and you are guessing;</li>
+<li>the workflow touches customers, money, health, legal, financial, or
+public claims.</li>
+</ul>
+<p>DW AI Studio, mentors, friends, forums, docs, and other courses can
+all fit here. The free essentials are not hidden. Paid help is for
+speed, judgement, troubleshooting, adaptation, and accountability.</p>
+<hr />
+<h1 id="appendices">Appendices</h1>
+<h2 id="appendix-a--starter-prompt">Appendix A — Starter prompt</h2>
+<pre class="text"><code>I am new to using AI as a system. Help me build one tiny routine from a real task.
+
+My task:
+[turn messy notes into a plan / draft an email / research a decision / learn a topic]
+
+My messy input:
+[paste non-sensitive notes, or replace private details with placeholders]
+
+My goal:
+[what I want back]
+
+My red lines:
+Do not send messages, post publicly, spend money, change accounts, delete anything,
+make commitments, make final decisions for me, ask for secrets, or continue if my
+input contains sensitive/private material that should be replaced with placeholders.
+Do not make therapy, counselling, diagnosis, treatment, medical, legal, financial,
+tax, crisis, regulated-advice, or guaranteed-outcome claims.
+
+Please give me:
+1. a plain-English name for this workflow;
+2. the inputs you need next time;
+3. a useful first draft or organized output;
+4. a checklist I can use to review it;
+5. anything risky that needs owner approval;
+6. one sentence I should add to my context card for next time.</code></pre>
+<h2 id="appendix-b--systems-thinking-prompt">Appendix B —
+Systems-thinking prompt</h2>
+<pre class="text"><code>Teach me this like a practical system.
+
+Topic/workflow: [what I want to learn]
+Outcome I want: [what I should be able to do]
+My current level: [beginner/intermediate/what I already know]
+Constraints: [time, tools, budget, platform, risks]
+
+Please:
+1. explain the mental model;
+2. show the workflow step by step;
+3. give 3 examples;
+4. quiz me to find gaps;
+5. correct my understanding;
+6. give me one small practice task;
+7. define how I verify whether I did it correctly;
+8. suggest how to update my notes/prompts after the attempt;
+9. keep risky actions draft-only and flag anything that needs owner approval.
+
+Do not make therapy, counselling, diagnosis, treatment, medical, legal,
+financial, tax, crisis, regulated-advice, or guaranteed-outcome claims.</code></pre>
+<h2 id="appendix-c--developer-build-prompt">Appendix C — Developer build
+prompt</h2>
+<pre class="text"><code>I am learning to become an AI developer. Help me build this project in small,
+safe steps.
+
+Project idea:
+[describe it]
+
+Current level:
+[beginner / some coding / comfortable with basics]
+
+Constraints:
+[Mac/Windows, tools, time, budget]
+
+Safety rules:
+- Do not ask for secrets, passwords, API keys, 2FA codes, private tokens, card
+  details, customer data, or sensitive records.
+- Do not deploy, push public, create accounts, change billing, delete files, send
+  messages, or change settings without owner approval.
+- Start with a plan and file list before code.
+- Keep changes small.
+- Include tests or a verification checklist.
+- Explain every command before asking me to run it.
+
+Please give me:
+1. the smallest useful version;
+2. files needed;
+3. acceptance criteria;
+4. owner gates;
+5. step-by-step build plan;
+6. how to verify PASS/HOLD/FIX.</code></pre>
+<h2 id="appendix-d--code-review-prompt">Appendix D — Code review
+prompt</h2>
+<pre class="text"><code>Review this code/diff like a cautious AI developer.
+
+Check:
+1. Does it match the spec?
+2. Are there hidden account, network, file, deletion, deploy, or public-send actions?
+3. Are secrets avoided?
+4. Are errors handled?
+5. Are tests or evals present?
+6. Is the README accurate?
+7. What should be PASS, HOLD, or FIX?
+
+Do not approve deployment, public push, spending, account changes, or destructive
+commands.</code></pre>
+<h2 id="appendix-e--weekly-self-update-prompt">Appendix E — Weekly
+self-update prompt</h2>
+<pre class="text"><code>Review the last 7 days using only what I provide. Ask up to 5 clarifying questions
+if needed. Then produce:
+1. what changed;
+2. what should update in my profile/context;
+3. which goals, assumptions, prompts, or routines are stale and should be pruned;
+4. which agent instructions or review gates should change;
+5. one simple next-week operating rhythm;
+6. any risky actions that need owner approval.
+
+Do not make clinical, medical, legal, financial, tax, crisis, or guaranteed-outcome
+claims. Keep risky actions draft-only.</code></pre>
+<h2 id="appendix-f--owner-checklist">Appendix F — Owner checklist</h2>
+<p>Before any action, ask:</p>
+<ul>
+<li>Does this touch secrets, accounts, money, provider setup, public
+repo visibility, deployment, DNS, external messages, customer data,
+deletion, or regulated claims?</li>
+<li>Do I understand what will happen?</li>
+<li>Have I inspected the diff or command?</li>
+<li>Have I verified facts outside the AI where needed?</li>
+<li>Am I comfortable owning the outcome?</li>
+</ul>
+<p>If no, HOLD.</p>
+<hr />
+<h2 id="important-boundary">Important boundary</h2>
+<p>DWAI shares practical AI and AI-developer-path resources for
+thinking, drafting, organizing, researching, reviewing, learning,
+coding, debugging, testing, building small AI apps, and shipping
+owner-controlled projects. This is not therapy, counselling, diagnosis,
+ADHD or addiction treatment, medical advice, legal advice, financial
+advice, tax advice, crisis support, regulated professional advice, or a
+guarantee of clarity, productivity, income, saved time, business
+results, jobs, clients, or any personal outcome. AI outputs are drafts.
+The owner approves risky action.</p>
+</body>
+</html>
