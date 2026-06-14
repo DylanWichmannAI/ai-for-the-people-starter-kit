@@ -8,7 +8,7 @@ description: Use when user needs Hermes/coordinator to recover, audit, diagnose,
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # AI Stack Recovery
@@ -51,7 +51,7 @@ Do not use this for normal feature implementation; route that through `coordinat
 2. **Evidence hierarchy beats memory.** Prefer live files, git history, local docs, exported logs, and current cron/tool config over recollection.
 3. **Secrets are presence-only.** Report whether credentials/config paths exist; never print secret values.
 4. **Separate truth from plan.** Say what is known now, what is inferred, what is missing, and what action is proposed.
-5. **Do not collapse machine boundaries.** local machine, personal laptop, agent gateway, legacy agent, Telegram gateways, and cloud services may have different authority.
+5. **Do not collapse machine boundaries.** local machine, secondary machine, agent gateway, legacy agent, Telegram gateways, and cloud services may have different authority.
 6. **Archive before mutation.** If an approved cleanup/rewrite is needed, snapshot or copy the relevant file/list first.
 
 ## Unified Recovery Workflow

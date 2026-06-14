@@ -10,12 +10,12 @@
     "html": "/resources/20-minute-ai-starter-workflow.html",
     "markdown": "/resources/20-minute-ai-starter-workflow.md",
     "text": null,
-    "pdf_bytes": 143333,
-    "pdf_sha256": "2b77e368c5a6f72c371f8e1a00274a6b0028f230a733ee0993bc4c229506d6b3",
-    "html_bytes": 10728,
-    "html_sha256": "8afaec2b736726bf2bdba4c886656897736c5e7e6f6467bb49e0b5092823c78d",
-    "markdown_bytes": 4737,
-    "markdown_sha256": "be4692c26fb2c317b02f59de62a5f2234ee22116b737ef867470a575a6579f59"
+    "pdf_bytes": 192758,
+    "pdf_sha256": "b53dcc6b92cfc492cb8636fd5b5a6e47f38290154f742d95282de4f5acab62d4",
+    "html_bytes": 12402,
+    "html_sha256": "d15d5ce53476237874788645bb33f20d1d63b10316d17a8b7836bb5200d81a6a",
+    "markdown_bytes": 4735,
+    "markdown_sha256": "30f41eb8b9627d15b51e4997812b05a67e7561f130e011e5c24cf8b7a7ea25c3"
   },
   {
     "slug": "ai-for-the-people-full-book",
@@ -28,12 +28,12 @@
     "html": "/resources/ai-for-the-people-full-book.html",
     "markdown": "/resources/ai-for-the-people-full-book.md",
     "text": null,
-    "pdf_bytes": 496411,
-    "pdf_sha256": "4ca5c24a470efd1e7111d69c2c9ea7ac26db9ade241bd0731cf19be4fcb6ead1",
-    "html_bytes": 99702,
-    "html_sha256": "581b0e5973cc04c5f05ed81a106468a107bf954c0e38c461433a1853e3afa077",
-    "markdown_bytes": 44073,
-    "markdown_sha256": "06a8d80b183e3cae8b5ea35bfe4bc469e76b1dd899d358b65f7e23b90b9419a1"
+    "pdf_bytes": 891772,
+    "pdf_sha256": "989aa5fd59cbeef762d6254e7deedcbad68ec9f608062d57124f92104bea5af3",
+    "html_bytes": 101644,
+    "html_sha256": "bc9c46af248f2740c34c7dfb142d6ea6a07843b9a8d4a22084120fea558dda92",
+    "markdown_bytes": 44086,
+    "markdown_sha256": "d6f7f5b0a19cbd0e2365fa19eda992cc6ea11327e0964c0a2707e9aa2f9e83e1"
   },
   {
     "slug": "owner-approval-checklist",
@@ -46,12 +46,12 @@
     "html": "/resources/owner-approval-checklist.html",
     "markdown": "/resources/owner-approval-checklist.md",
     "text": null,
-    "pdf_bytes": 121925,
-    "pdf_sha256": "729bbbce87162406bc00fc4f769e1e39ed6b3796f399ae460743984b4f2c62ab",
-    "html_bytes": 10344,
-    "html_sha256": "b7b6aee0a2179125a2e5a65a8227f3e9e436ac130c3fcb696b65e6bd77efdca6",
-    "markdown_bytes": 4224,
-    "markdown_sha256": "1737a1151c34fd3dc89ea5a98eb851d04107ce6c437f9dbc7e88335f51918832"
+    "pdf_bytes": 175428,
+    "pdf_sha256": "ac0774967f020772e97254d346c07f8c6bc4357a839904c1a54fcff65484f13c",
+    "html_bytes": 12068,
+    "html_sha256": "e24a899eb502bd4c41387192f0a12700db39d95f5393448316d159e8bb8b604c",
+    "markdown_bytes": 4217,
+    "markdown_sha256": "dd6b46bcb90f7f85f6b75d195833f11199b0ce32f2d775d9c949008704005678"
   },
   {
     "slug": "printable-workbook",
@@ -64,12 +64,12 @@
     "html": "/resources/printable-workbook.html",
     "markdown": "/resources/printable-workbook.md",
     "text": null,
-    "pdf_bytes": 177412,
-    "pdf_sha256": "cf742b90c2b0f59eb1f43e7cf4f84e5c73dbb94673b62fde1e7ab8f86ec3ffe4",
-    "html_bytes": 18191,
-    "html_sha256": "666c8fddb49b14aadf94d88848f102e306988de34c44a32516a230d7e37265ad",
-    "markdown_bytes": 5402,
-    "markdown_sha256": "12f4e9a3721d007a4157899717fe9bf72339b7618aaca215eb493abba7ec6c32"
+    "pdf_bytes": 242075,
+    "pdf_sha256": "f5f11d15833e020879a6ca09f5545c92edc8e678e3a9e9db425f410c36e905fa",
+    "html_bytes": 19947,
+    "html_sha256": "4d9de7b4388e0c11c0b3fe5689b72c21f9780dbcb415dc583dbcfef5d385d9e1",
+    "markdown_bytes": 5401,
+    "markdown_sha256": "de6b1415e587d9e569e6a918f5ed583a0326ee2f64fd990e723a529054bdb58f"
   },
   {
     "slug": "context-card-template",
@@ -82,12 +82,12 @@
     "html": "/resources/context-card-template.html",
     "markdown": "/resources/context-card-template.md",
     "text": null,
-    "pdf_bytes": 121996,
-    "pdf_sha256": "4427163ab64fdb9851134a1a02fd9d46b90042bdbc2f7a46d9f3b108a96cfe63",
-    "html_bytes": 9682,
-    "html_sha256": "4143db0c45fd5937d04ce4bbd6bf73441666a3c0c55e9f4b063261a359ec1196",
-    "markdown_bytes": 3622,
-    "markdown_sha256": "b239d9e156045d2a7088739e75e3c191a1e1a126c7d255017dbdff43c712e00b"
+    "pdf_bytes": 174964,
+    "pdf_sha256": "500c6ecb3fe259c70660a61e8987288d45a847fb0b8f3c2c9622a6a15458c8da",
+    "html_bytes": 11358,
+    "html_sha256": "5832ef9b33cbb815d12bad30730afd2793aaf38d7631a358faee1bb2355604c8",
+    "markdown_bytes": 3621,
+    "markdown_sha256": "99ce93b6d459a3a568eec8b02967126590b7f858ee14c6a560915c0fce2acee2"
   },
   {
     "slug": "starter-prompt-pack",
@@ -100,14 +100,14 @@
     "html": "/resources/starter-prompt-pack.html",
     "markdown": "/resources/starter-prompt-pack.md",
     "text": "/resources/starter-prompt-pack.txt",
-    "pdf_bytes": 155213,
-    "pdf_sha256": "422360d2ccfadc0d02ff58c87f5b6301e48cf78889e7cfcb4ac4798e085c98a7",
-    "html_bytes": 11750,
-    "html_sha256": "cddc2dae315ed668664966f3e72136ff9fa8ee6a7e5b31e726a47ae7939c4cef",
-    "markdown_bytes": 5562,
-    "markdown_sha256": "9fbdde439b7b97c3d8cb2d0d95af8eee547927d6eee82c525bd19f941b25e00c",
-    "text_bytes": 5442,
-    "text_sha256": "1cafe9797c96124f94b638debc1ff432f55d836286bfa935afe01f57ac78966f"
+    "pdf_bytes": 210472,
+    "pdf_sha256": "d5963dce8dfd53dfdf91b12643a13c0b7d6dd936b213210586dbb8cffce126cb",
+    "html_bytes": 13635,
+    "html_sha256": "b3f16452cd79e7861b293a22e8efda391c0f48c3d8e6b1fce1021354f87077dc",
+    "markdown_bytes": 5568,
+    "markdown_sha256": "89f20ad0ed559324133310d100748efba05bebd667f5d1f4b86ce5f7cec64d08",
+    "text_bytes": 5448,
+    "text_sha256": "b2489e673cec0694a61998898bac6220ad4a4e93a60c05dc0849afa3ca27a109"
   },
   {
     "slug": "seven-day-starter-routine",
@@ -120,12 +120,12 @@
     "html": "/resources/seven-day-starter-routine.html",
     "markdown": "/resources/seven-day-starter-routine.md",
     "text": null,
-    "pdf_bytes": 132719,
-    "pdf_sha256": "b3d7a50fa261f551b22b668364fbd9320741e95f3d710c57ed5414a23f2abe07",
-    "html_bytes": 9928,
-    "html_sha256": "463a4bde8ae7734e3b6aa618ff25da4fa546d7026d150955bbe2a548ad2a5ee9",
-    "markdown_bytes": 3989,
-    "markdown_sha256": "851a47c0610a4c2ff123388ef9d204cc53cec6c8e982d58bf609aab85e74adfa"
+    "pdf_bytes": 185786,
+    "pdf_sha256": "35c4eb26a137e953bf61b77cc2076da1d352b4eda9f95135affb26804f60307c",
+    "html_bytes": 11711,
+    "html_sha256": "86b4eef046ebf15045bfdf88f44940a698d10088b9f94feb22bd65e4debdda9d",
+    "markdown_bytes": 3995,
+    "markdown_sha256": "66d3b790bb43468daa20d39040d23ed37975f92b2f0f44e19d5b41c57a15fcbe"
   },
   {
     "slug": "weekly-self-update-sheet",
@@ -138,14 +138,14 @@
     "html": "/resources/weekly-self-update-sheet.html",
     "markdown": "/resources/weekly-self-update-sheet.md",
     "text": "/resources/weekly-self-update-sheet.txt",
-    "pdf_bytes": 134252,
-    "pdf_sha256": "be8f8791fc4b7069d514599ce139f53c6a52297c5db2ba5e06aa0ee39a921065",
-    "html_bytes": 9887,
-    "html_sha256": "b10bde803defd11b458f03f174dd8cd623860f6a617536b656f44f1a54a7a311",
-    "markdown_bytes": 3843,
-    "markdown_sha256": "f8588ecc71478b1d8a95a1afb7ed9f41ceda337dbd16eeb01a9321f95ed0f922",
-    "text_bytes": 3831,
-    "text_sha256": "063ed29829ca6eea739d300a97a5ff0d1a06aa79ebcf8016843e795d71291291"
+    "pdf_bytes": 193715,
+    "pdf_sha256": "08e5060d97a00b209b32aa9937d12b31e8834941e6f8a6c26db7c8567aa946ee",
+    "html_bytes": 11830,
+    "html_sha256": "4682cee8c6308368aef181d3ce65c6d7b9a0e8394e33fb7a3e32111a184e357d",
+    "markdown_bytes": 3849,
+    "markdown_sha256": "650af13f9ddad3601ae23ba5139c109b792c28763c1ae3fdf8b04e1abd2b1fda",
+    "text_bytes": 3837,
+    "text_sha256": "1fa2415f62b929514febf4cfd1493b666062b13ff24f0cd813b039c07404280d"
   },
   {
     "slug": "systems-thinking-mindset",
@@ -158,12 +158,12 @@
     "html": "/resources/systems-thinking-mindset.html",
     "markdown": "/resources/systems-thinking-mindset.md",
     "text": null,
-    "pdf_bytes": 138888,
-    "pdf_sha256": "db9389ba86d20bea9ed35d0bf17fb03977ac6a07f4bf5acd23e7239980b98092",
-    "html_bytes": 10202,
-    "html_sha256": "f7bbac397ecccdaa0b9571a138b3e2561d3d6fb4b0c549c9a77614300514b736",
-    "markdown_bytes": 4270,
-    "markdown_sha256": "1b03a71343e07dc7eca36cae965d2363e2e4cd6da733e725178ad487c5b4a3f1"
+    "pdf_bytes": 192733,
+    "pdf_sha256": "b70d9acdac38e0715e0947e315518dbe8726a0db982fdf3e74b746b04b2432f1",
+    "html_bytes": 11957,
+    "html_sha256": "3a7d41ec786a5706f89ce10e7b900c2bf8885a2c3943e068b50fed1a6eac1da9",
+    "markdown_bytes": 4346,
+    "markdown_sha256": "e2a76230da3adbe91c4161410e5b154495ef99d8774a79ee666bda4a204768b3"
   },
   {
     "slug": "ai-developer-path-map",
@@ -176,12 +176,12 @@
     "html": "/resources/ai-developer-path-map.html",
     "markdown": "/resources/ai-developer-path-map.md",
     "text": null,
-    "pdf_bytes": 122812,
-    "pdf_sha256": "4e423cb0912606ee567ed0defa73a81aa35047aca650833134384d28d733dd1a",
-    "html_bytes": 10112,
-    "html_sha256": "aac9ab9519554212279563451371f6235dd36b4f07bd30d81e2c9bfaa3da2ea0",
-    "markdown_bytes": 4197,
-    "markdown_sha256": "c5f1ed946abdb7dc53033b1eb4f5abe80653b80186b8e5770f652eff61c658b1"
+    "pdf_bytes": 171652,
+    "pdf_sha256": "f033eceff695549bd08dc0efe55fa49ccc050c685e66ec0ddc67198f3a30feb2",
+    "html_bytes": 11850,
+    "html_sha256": "ad38f043bbfdc9f0388ba246d2a52f28c7dcc4d1de4c617af4e385f6998e3c04",
+    "markdown_bytes": 4196,
+    "markdown_sha256": "1959b67fd0ea04eaa5236627bcd8d8b7b462dbd9682c06cf1faf546a59a97341"
   },
   {
     "slug": "public-faq-boundaries",
@@ -194,12 +194,12 @@
     "html": "/resources/public-faq-boundaries.html",
     "markdown": "/resources/public-faq-boundaries.md",
     "text": null,
-    "pdf_bytes": 122384,
-    "pdf_sha256": "9c067b6fd0d950bb99e59f926c26bb6b07c5f14608026c2e4ddca2f5b647c166",
-    "html_bytes": 10227,
-    "html_sha256": "c513043a41ada10c342ba8a3028b90402ba19596334f60c11e9b2434c3ba008a",
-    "markdown_bytes": 4276,
-    "markdown_sha256": "bc810727ba78ef9699663bfd2b97fabed5c55695928ca68bf16724b9220a4f0a"
+    "pdf_bytes": 174361,
+    "pdf_sha256": "890cbf774f6a8f5b215a098ea6434b1ccb2e1967ca15026dd7644382efb6a191",
+    "html_bytes": 11951,
+    "html_sha256": "eb011b155d859a5988ede36bb9cee0916bc579972f17af486c9115963713598f",
+    "markdown_bytes": 4275,
+    "markdown_sha256": "192d1bf2de52b31e7973389e67fc4685569480ba695009ade81efeef2c691b85"
   },
   {
     "slug": "troubleshooting-bad-ai-outputs",
@@ -212,11 +212,11 @@
     "html": "/resources/troubleshooting-bad-ai-outputs.html",
     "markdown": "/resources/troubleshooting-bad-ai-outputs.md",
     "text": null,
-    "pdf_bytes": 128597,
-    "pdf_sha256": "8b53b481c3d668d363c943faec07b323e304526b3fb494aba272f41e0bfb436c",
-    "html_bytes": 9379,
-    "html_sha256": "62b7e83a234a954fb8ba05dcfc950bcb1a66622475d292ed59361d30d9e576ac",
-    "markdown_bytes": 3536,
-    "markdown_sha256": "bad68e2d9a882ce979b0721e4d2cdbcdda8f673520d539f2b7b4ac210e6162ea"
+    "pdf_bytes": 177409,
+    "pdf_sha256": "de66b393f0925cf6806569b9a043559efdffcfaa1a6e64163e7823ef1471ba12",
+    "html_bytes": 10997,
+    "html_sha256": "d34086e09354350f53ec588e7e49e93b8734921d2ece1a704ded153585268560",
+    "markdown_bytes": 3535,
+    "markdown_sha256": "54a638f18147c9ca25d0f9d16cdb10c0ce02a399d2953b4c995e1440f5039b32"
   }
 ]

@@ -8,7 +8,7 @@ description: Route user work across coordinator/Hermes, Goose, Codex, Claude Cod
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # AI Agent Routing

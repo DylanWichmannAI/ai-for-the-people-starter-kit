@@ -7,7 +7,7 @@ description: Fetch YouTube video transcripts and transform them into structured 
 category: media
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Youtube Content

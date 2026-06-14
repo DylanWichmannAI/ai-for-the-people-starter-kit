@@ -7,7 +7,7 @@ description: 'Use when the user''s request is a good fit for Odysseus: local Kim
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Odysseus Local Workbench

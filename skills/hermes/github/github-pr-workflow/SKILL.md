@@ -4,7 +4,7 @@ description: 'GitHub PR lifecycle: branch, commit, open, CI, merge.'
 category: github
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Github Pr Workflow

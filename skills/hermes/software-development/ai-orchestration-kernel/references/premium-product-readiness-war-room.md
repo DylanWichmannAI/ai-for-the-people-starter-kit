@@ -52,7 +52,7 @@ For user, product claims must match what the buyer can actually do after receivi
    - Do not let one giant prompt fail at max turns and leave the product assumed complete.
 
 6. **Minimum premium setup kit contents**
-   - local machine/personal laptop choice and macOS prep.
+   - local machine/secondary machine choice and macOS prep.
    - VS Code setup and workspace template.
    - Claude Code setup/auth/project pattern.
    - Codex setup/auth/project pattern.

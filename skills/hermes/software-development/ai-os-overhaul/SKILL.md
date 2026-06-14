@@ -7,7 +7,7 @@ description: Execute a complete system overhaul for the user's AI OS. Used when 
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # AI Os Overhaul

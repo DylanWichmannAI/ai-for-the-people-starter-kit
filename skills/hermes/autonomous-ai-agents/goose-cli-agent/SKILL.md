@@ -6,7 +6,7 @@ description: Use Goose (block-goose-cli) as the user's local AI agent for code, 
 category: autonomous-ai-agents
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Goose Cli Agent

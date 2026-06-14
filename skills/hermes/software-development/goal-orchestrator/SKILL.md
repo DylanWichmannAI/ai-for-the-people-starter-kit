@@ -7,7 +7,7 @@ description: 'The core "drop goal → execute" pipeline for the user''s AI OS. U
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Goal Orchestrator

@@ -4,7 +4,7 @@ description: 'Author in-repo SKILL.md: frontmatter, validator, structure.'
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Hermes Skill Authoring

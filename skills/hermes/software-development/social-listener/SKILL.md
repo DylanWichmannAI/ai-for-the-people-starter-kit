@@ -6,7 +6,7 @@ description: Monitor the user's Instagram and YouTube presence. Generate daily s
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Social Listener

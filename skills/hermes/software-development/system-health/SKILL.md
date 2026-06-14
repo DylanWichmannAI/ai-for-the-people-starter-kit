@@ -6,7 +6,7 @@ description: 'Monitor the user''s local machine stack health. Focus on what matt
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # System Health

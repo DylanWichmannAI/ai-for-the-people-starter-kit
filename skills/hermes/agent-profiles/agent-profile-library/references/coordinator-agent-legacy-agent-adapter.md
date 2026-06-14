@@ -59,8 +59,8 @@ Every run returns:
 - `status`: PASS, PASS-WITH-BLOCKERS, NEEDS-FIX, BLOCKED, DEFERRED, or STOP
 - `evidence`: exact non-secret files/checks/sources used
 - `actions_taken`: read-only/draft-only outputs created
-- `blocked_lanes`: missing credentials, connector setup, approval, platform readiness, or personal laptop boundary
-- `next_owner`: coordinator, Codex, Claude Code, agent gateway/sandbox agent, user, personal laptop Pro lane, or future legacy agent
+- `blocked_lanes`: missing credentials, connector setup, approval, platform readiness, or secondary machine boundary
+- `next_owner`: coordinator, Codex, Claude Code, agent gateway/sandbox agent, user, secondary machine lane, or future legacy agent
 - `next_prompt`: one concrete escalation prompt if needed
 
 ## Promotion gate

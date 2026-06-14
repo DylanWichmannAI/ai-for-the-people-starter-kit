@@ -8,7 +8,7 @@ description: Use when user asks coordinator/Hermes to reason about, design, rout
 category: agent-profiles
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Agent Stack Systems Architect

@@ -5,7 +5,7 @@ description: Karpathy's LLM Wiki — build and maintain a persistent, interlinke
 category: research
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # LLM Wiki

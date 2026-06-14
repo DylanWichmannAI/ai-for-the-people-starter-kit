@@ -4,7 +4,7 @@ description: Clone/create/fork repos; manage remotes, releases.
 category: github
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Github Repo Management

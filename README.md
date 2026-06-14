@@ -36,6 +36,14 @@ That split keeps the website clean and lets this repo become the workbook/toolbo
 
 No Terminal path: click **Code → Download ZIP** on GitHub, unzip it, then open the Markdown files in `resources/`, `docs/`, `tracks/`, and `templates/`. You can still use the book, workbook, prompts, and owner gates without installing anything.
 
+If you are on your phone, use GitHub’s file viewer and open these three first:
+
+- [`resources/20-minute-ai-starter-workflow.md`](resources/20-minute-ai-starter-workflow.md)
+- [`templates/owner-gates.md`](templates/owner-gates.md)
+- [`resources/ai-for-the-people-full-book.md`](resources/ai-for-the-people-full-book.md)
+
+Ignore `skills/hermes/` until you already understand the manual workflow and want optional local coordinator procedures.
+
 ### If you cloned this repo
 
 Prerequisites: Git, a Bash-compatible shell, and `python3`. Windows users should use WSL or Git Bash.
@@ -101,6 +109,13 @@ AI drafts. The owner approves risky action.
 Hermes is optional. You can learn the whole method with ChatGPT, Claude, Gemini, VS Code, GitHub, and your own notes.
 
 Hermes becomes useful later when you want a local coordinator that remembers procedures, loads skills, runs tools, and helps verify work. This repo includes public skills for that later stage, but it does not install any private setup.
+
+## License
+
+- Code and scripts: MIT License — see [`LICENSE-CODE-MIT`](LICENSE-CODE-MIT).
+- Written curriculum, templates, examples, worksheets, and resources: CC BY 4.0 — see [`LICENSE-CONTENT-CC-BY-4.0`](LICENSE-CONTENT-CC-BY-4.0).
+
+Reuse, adapt, and teach from it. Attribute **AI for the People / DWAI** when reusing substantial parts.
 
 ## Done condition
 

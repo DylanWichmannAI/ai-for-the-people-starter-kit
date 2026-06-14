@@ -65,7 +65,7 @@ THIS DOES/DOES NOT CHANGE LANE
 
 What I see
 Research verdict
-Practical implication for your local machine / personal laptop
+Practical implication for your local machine / secondary machine
 Important-list item
 Future Codex project brief
 Best one-line interpretation

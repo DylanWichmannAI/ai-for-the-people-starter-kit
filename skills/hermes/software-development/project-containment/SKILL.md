@@ -7,7 +7,7 @@ description: 'Use when user gives coordinator/Hermes any request: decide whether
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Project Containment

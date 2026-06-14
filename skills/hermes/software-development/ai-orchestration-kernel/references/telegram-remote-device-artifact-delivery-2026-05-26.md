@@ -6,7 +6,7 @@ user is chatting with coordinator on Telegram while using a different device fro
 
 ## Failure pattern observed
 
-coordinator created a useful local Markdown packet on the local machine and repeatedly replied with a Mac filesystem path or `MEDIA:` reference in the assistant response. user was on a personal laptop Pro and needed the actual content delivered through Telegram. The path was not usable to him from the personal laptop, causing frustration.
+coordinator created a useful local Markdown packet on the local machine and repeatedly replied with a Mac filesystem path or `MEDIA:` reference in the assistant response. user was on a secondary machine and needed the actual content delivered through Telegram. The path was not usable to him from the secondary machine, causing frustration.
 
 ## Correct pattern
 
@@ -28,7 +28,7 @@ coordinator created a useful local Markdown packet on the local machine and repe
 
 Good:
 
-> You're right. You're on the personal laptop, so the local machine path is useless. I am sending the actual attachment through Telegram now.
+> You're right. You're on the secondary machine, so the local machine path is useless. I am sending the actual attachment through Telegram now.
 
 If attachment keeps failing:
 

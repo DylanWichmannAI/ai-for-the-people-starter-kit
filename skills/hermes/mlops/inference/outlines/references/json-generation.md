@@ -476,7 +476,7 @@ class Product(BaseModel):
 
 prompts = [
     "Product: iPhone 15, $999",
-    "Product: personal laptop Pro, $2499",
+    "Product: secondary machine, $2499",
     "Product: AirPods, $179"
 ]
 

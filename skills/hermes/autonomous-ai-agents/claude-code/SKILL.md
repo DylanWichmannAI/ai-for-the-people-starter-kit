@@ -6,7 +6,7 @@ description: Delegate coding tasks to Claude Code (Anthropic's CLI agent). Use f
 category: autonomous-ai-agents
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Claude Code

@@ -8,7 +8,7 @@ Hermes is **not required** for day one. Start with the book, workbook, prompts, 
 
 This library now contains **118 public skills**:
 
-- 115 generalized skills adapted from the active local Hermes skill library.
+- 115 generalized skills adapted from the public optional Hermes skill library.
 - 3 beginner starter-kit skills created specifically for this public repo.
 - 651 sanitized support files under `references/`, `templates/`, `scripts/`, or `assets/` where the source skill had public-useful material.
 
@@ -38,7 +38,7 @@ These public skills do **not** include private memory, auth files, API keys, bro
 Some skills are marked:
 
 - `direct-public-sanitized` — generic tool/workflow skill with public-safe wording.
-- `generalized-from-private-workflow` — distilled from a private operating pattern and rewritten for a new user's own setup.
+- `public-safe-workflow` — distilled from a private operating pattern and rewritten for a new user's own setup.
 - `starter-kit-original` — beginner skill written directly for this public repo.
 
 Before using any skill: read it, replace example paths/tools/channels with your own, and keep owner approval gates for money, accounts, public posting, messages, deletes, deploys, customer/private data, code changes, credentials, and regulated claims.

@@ -7,7 +7,7 @@ description: 'Hermes/coordinator-native operating doctrine for the user''s stack
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # AI Orchestration Kernel
@@ -95,7 +95,7 @@ coordinator is not legacy agent.
 
 When user says “for you / Hermes / coordinator,” create Hermes-native doctrine, memory, or skills — not a Codex project `CLAUDE.md` unless explicitly requested.
 
-When doctrine controls agent gateway/legacy agent/personal laptop agents, propagate it into actual runtime prompt/policy surfaces too: SOUL.md/profile instructions, agent prompt files, shared policy files, reusable skills, and Codex/Claude build briefs. Memory alone is not enough.
+When doctrine controls agent gateway/legacy agent/secondary machine agents, propagate it into actual runtime prompt/policy surfaces too: SOUL.md/profile instructions, agent prompt files, shared policy files, reusable skills, and Codex/Claude build briefs. Memory alone is not enough.
 
 ### Standalone-agent truth gate
 
@@ -111,7 +111,7 @@ Before promising "agents that work underneath coordinator," classify each surfac
 
 If user asks for standalone agents, build or route toward the runtime surface first, then attach skills/doctrine. A skill can be the agent's brain; it is not the agent's body. Cron can schedule the body; it is not the body. Verification must prove profile/project/runtime files and launch paths exist, not only that SKILL.md exists.
 
-Every new personal laptop Hermes agent must include the user’s Universal Workflow Orchestration Protocol: plan non-trivial tasks, use focused subagents, learn from corrections, verify before done, prefer elegant/simple solutions, respect approval gates, and hand off concisely.
+Every new secondary machine Hermes agent must include the user’s Universal Workflow Orchestration Protocol: plan non-trivial tasks, use focused subagents, learn from corrections, verify before done, prefer elegant/simple solutions, respect approval gates, and hand off concisely.
 
 Canonical local doctrine files:
 - `/path/to/your/workspace

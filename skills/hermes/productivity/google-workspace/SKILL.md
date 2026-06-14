@@ -4,7 +4,7 @@ description: Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.
 category: productivity
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Google Workspace

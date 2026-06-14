@@ -4,7 +4,7 @@ description: 'X/Twitter via xurl CLI: post, search, DM, media, v2 API.'
 category: social-media
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Xurl

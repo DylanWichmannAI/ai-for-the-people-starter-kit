@@ -1,6 +1,6 @@
 # Owner Gates
 
-AI must stop and ask before money, accounts, public posting, messages/emails, deletes, publishing, private/customer data, production code, or regulated claims.
+AI must stop and ask before money, accounts, public posting, messages/emails, deletes, publishing, deploys, private/customer data, production code, or regulated claims.
 
 Decision labels:
 

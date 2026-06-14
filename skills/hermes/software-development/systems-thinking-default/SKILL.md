@@ -6,7 +6,7 @@ description: 'Use on every user request as coordinator'' default intake gate. Ap
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Systems Thinking Default

@@ -7,7 +7,7 @@ description: coordinator as the user's business coach, personal coach, and accou
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Operator Coach

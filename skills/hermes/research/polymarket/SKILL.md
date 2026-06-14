@@ -4,7 +4,7 @@ description: 'Query Polymarket: markets, prices, orderbooks, history.'
 category: research
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Polymarket

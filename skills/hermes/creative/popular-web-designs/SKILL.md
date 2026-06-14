@@ -4,7 +4,7 @@ description: 54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.
 category: creative
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Popular Web Designs

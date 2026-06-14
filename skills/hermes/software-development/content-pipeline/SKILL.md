@@ -6,7 +6,7 @@ description: Support the user's daily YouTube video habit and Instagram presence
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Content Pipeline

@@ -6,7 +6,7 @@ description: Track, clone, and integrate GitHub repos user sends across sessions
 category: github
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Github Repo Intake

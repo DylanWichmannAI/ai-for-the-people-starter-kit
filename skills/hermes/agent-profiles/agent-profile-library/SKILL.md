@@ -3,12 +3,12 @@ name: agent-profile-library
 description: Use when user asks coordinator/Hermes to design, route, activate, audit,
   or operate dedicated coordinator/Hermes specialist agents. Umbrella library for
   local machine governance agents, builder/verifier lanes, connector monitors, website/business
-  agents, agent gateway adapters, and dormant personal laptop-only profiles; preserve
+  agents, agent gateway adapters, and optional local-only profile patterns; preserve
   narrow profile details in references/ instead of one-skill-per-agent entries.
 category: agent-profiles
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Agent Profile Library
@@ -35,7 +35,7 @@ Use this for:
 
 - Routing user requests to a named coordinator/Hermes specialist agent.
 - Designing or consolidating dedicated profile agents.
-- Reviewing whether an agent should be local machine read-only, Codex/OpenCode builder-controller, account-connected draft-only, personal laptop-only dormant, or production runtime adapter.
+- Reviewing whether an agent should be local machine read-only, Codex/OpenCode builder-controller, account-connected draft-only, secondary-machine-only dormant, or production runtime adapter.
 - Creating/patching cron prompts for monitors and digest agents.
 - Reconstructing original session-specific profile doctrine from `references/`.
 
@@ -60,7 +60,7 @@ If these conflict, stop and report the conflict instead of inventing authority.
 | Builder-controller | codebase-builder, github-remediator, email-automation-builder, agent gateway-relay | Prepare repo-scoped prompts, test plans, acceptance criteria, handoff to Codex/OpenCode/Claude | No unsupervised production changes or gateway restarts |
 | Verifier / release | build-verifier, release-preflight, website-qa, security-watchtower | Deterministic checks, evidence bundle, pass/fail verdict, rollback notes | No deploys; no secret printing |
 | Business / growth | business-product-planner, website-manager, market-opportunity, content-drafting, lead-routing, email-triage, crm-outreach-draft | Draft strategy, backlog, copy, triage, follow-ups for approval | No autonomous sending/posting or CRM mutation without explicit approval |
-| Dormant personal laptop-only | finance-digest, media-company-ops, social-media-company, crm-outreach-draft where account scopes are personal | Keep inactive on local machine; draft activation requirements | No personal account actions on local machine |
+| Optional personal-account profile patterns | finance-digest, media-company-ops, social-media-company, crm-outreach-draft where account scopes are personal | Keep inactive until intentionally configured; draft activation requirements first | No personal account actions without explicit owner approval |
 | Runtime adapter / archive | legacy agent-adapter, ecosystem-interop, cross-machine-bridge | Preserve proof, mirror doctrine, append-only sync summaries | No production source-of-truth claims from mirrors |
 
 ## Specialist Profile Index
@@ -72,8 +72,8 @@ If these conflict, stop and report the conflict instead of inventing authority.
 - **Registry Doctrine** — updates or audits agent identities, authority ladders, promotion gates, red lines, and connector blockers.
 - **Baseline Activation** — first-day read-only inventory and readiness report before promoting monitors or cron jobs.
 - **EOD Governance** — same-day synthesis of cron outputs, generated specs, connector blockers, verification results, and next actions.
-- **Personal Boundary Gate** — blocks personal laptop/personal/media/accounting/social/CRM work from leaking into local machine website/business-agent lanes.
-- **Cross-Machine Bridge** — reconciles local machine and personal laptop status exports without SSH mutation, sync deletes, or remote commands.
+- **Personal Boundary Gate** — blocks secondary machine/personal/media/accounting/social/CRM work from leaking into local machine website/business-agent lanes.
+- **Cross-Machine Bridge** — reconciles local machine and secondary machine status exports without SSH mutation, sync deletes, or remote commands.
 - **Connector Governance** — classifies Gmail, Cloudflare, GitHub, YouTube, Instagram, Telegram, provider, deployment, and legacy agent connector risk.
 
 ### Monitoring and intelligence
@@ -109,9 +109,9 @@ If these conflict, stop and report the conflict instead of inventing authority.
 
 ### Personal / media / finance boundaries
 
-- **Finance Digest** — blocked personal laptop-only finance digest; no payments, transfers, trades, tax filings, or account changes.
-- **Media Company Ops** — blocked personal laptop-only media/client ops; no local machine activation unless explicitly opened.
-- **Social Media / Media Company** — blocked personal laptop-only drafting/analytics; never posts publicly without approval.
+- **Finance Digest** — blocked secondary-machine-only finance digest; no payments, transfers, trades, tax filings, or account changes.
+- **Media Company Ops** — blocked secondary-machine-only media/client ops; no local machine activation unless explicitly opened.
+- **Social Media / Media Company** — blocked secondary-machine-only drafting/analytics; never posts publicly without approval.
 
 ### agent gateway, legacy agent, and sandbox lanes
 
@@ -179,7 +179,7 @@ Reference opened: <references/<profile>.md or none>
 
 1. Treating profile names as separate skills forever. If the logic is the same class with a different surface, keep the class here and move exact detail to `references/`.
 2. Confusing draft authority with send/post/deploy authority. Drafting is safe only when the output is left for human approval.
-3. Letting personal laptop-only personal/accounting/media scopes run on the local machine stack.
+3. Letting secondary-machine-only personal/accounting/media scopes run on the local machine stack.
 4. Treating mirrors, interop buses, or archived legacy agent proof as production source of truth.
 5. Skipping deterministic verification because a specialist profile sounds authoritative.
 6. Printing secrets while doing connector, security, provider, or email checks.

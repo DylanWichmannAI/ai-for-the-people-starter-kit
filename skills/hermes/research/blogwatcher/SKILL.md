@@ -4,7 +4,7 @@ description: Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.
 category: research
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Blogwatcher

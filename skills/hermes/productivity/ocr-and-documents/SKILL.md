@@ -4,7 +4,7 @@ description: Extract text from PDFs/scans (pymupdf, marker-pdf).
 category: productivity
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Ocr And Documents

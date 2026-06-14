@@ -18,7 +18,7 @@ A clean starter repo with a few demo skills is not enough if the public promise 
    - Check whether installer/validator supports the intended layout: flat `skills/hermes/*/SKILL.md` vs categorized recursive `skills/hermes/<category>/<skill>/SKILL.md`.
 
 2. **Inventory local skills**
-   - Count active local Hermes skills separately from archived skills.
+   - Count public optional Hermes skills separately from archived skills.
    - Do not rely only on name search tools that may skip hidden/archive dirs; use a recursive `SKILL.md` inventory from the actual skills root.
    - Report active count, archive count, and public coverage percentage.
 

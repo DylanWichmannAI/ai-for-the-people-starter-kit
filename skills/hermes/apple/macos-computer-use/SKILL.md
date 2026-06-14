@@ -7,7 +7,7 @@ description: Drive the macOS desktop in the background — screenshots, mouse, k
 category: apple
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Macos Computer Use

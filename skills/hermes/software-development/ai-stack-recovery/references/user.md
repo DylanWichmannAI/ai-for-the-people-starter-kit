@@ -159,7 +159,7 @@ Study runs are read-only with respect to live config and services. They should d
 3. Treating third-party cloned repos as user architecture without evidence.
 4. Moving raw context into Hermes Knowledge instead of distilling it.
 5. Trusting stale docs or runtime snapshots over current local checks.
-6. Over-transferring local machine operational assumptions to a personal laptop/other-machine role.
+6. Over-transferring local machine operational assumptions to a secondary machine/other-machine role.
 7. Writing study logs from `read_file()` line-numbered output without stripping prefixes.
 
 ## Verification Checklist

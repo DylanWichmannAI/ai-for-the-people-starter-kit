@@ -6,7 +6,7 @@ description: Delegate coding tasks to OpenAI Codex CLI agent. Use for building f
 category: autonomous-ai-agents
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Codex

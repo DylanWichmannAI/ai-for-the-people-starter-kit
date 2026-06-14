@@ -6,7 +6,7 @@ description: Govern what gets cloned to the user's local machine. Enforces the r
 category: github
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Clone Governance

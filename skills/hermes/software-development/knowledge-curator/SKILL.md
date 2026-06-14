@@ -6,7 +6,7 @@ description: 'Capture every framework, decision, and learning into the user''s p
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Knowledge Curator

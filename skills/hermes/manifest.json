@@ -2,22 +2,22 @@
   {
     "name": "agent-profile-library",
     "title": "Agent Profile Library",
-    "description": "Use when user asks coordinator/Hermes to design, route, activate, audit, or operate dedicated coordinator/Hermes specialist agents. Umbrella library for local machine governance agents, builder/verifier lanes, connector monitors, website/business agents, agent gateway adapters, and dormant personal laptop-only profiles; preserve narrow profile details in references/ instead of one-skill-per-agent entries.",
+    "description": "Use when user asks coordinator/Hermes to design, route, activate, audit, or operate dedicated coordinator/Hermes specialist agents. Umbrella library for local machine governance agents, builder/verifier lanes, connector monitors, website/business agents, agent gateway adapters, and optional local-only profile patterns; preserve narrow profile details in references/ instead of one-skill-per-agent entries.",
     "category": "agent-profiles",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "agent-profiles/agent-profile-library",
     "skill_file": "agent-profiles/agent-profile-library/SKILL.md",
     "support_files": [
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-agent-gateway-relay.md",
         "size": 3178,
-        "sha256": "624922284004486f895e21baf064092d34cb9df58bcac546cb747b6acebb3cb1"
+        "sha256": "7f6878f6feadb5f725792130e493c2f95ba8f9729b3533344b06910c95031379"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-backup-archive-verifier.md",
         "size": 3644,
-        "sha256": "cec00c797b857d988786e13b130cf52928da2022ed1f4ad8b91d39789de8cfc3"
+        "sha256": "18add94db78c5c1ebc31e464c5213fdeb4a505fb38f246d234fb8f28dd27461e"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-baseline-activation.md",
@@ -32,12 +32,12 @@
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-business-product-planner.md",
         "size": 3168,
-        "sha256": "7c7f5e6e8fe816f7b09e2c97eef02401b6bb217d5ab53a3cb0641f9c44716922"
+        "sha256": "9084b79a3eb7285b372ea622c6833237dc051258b08e1625afe14488795d8245"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-codebase-builder.md",
         "size": 3240,
-        "sha256": "4d4ec7fa119760f420f720784a844041f0b5ffd2f3a7be606c940b67576b9d89"
+        "sha256": "6d53e513008cde2fc8fcef74f45864952dd9bd7b59fe4f49ff05c720d15fb0c3"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-connector-governance.md",
@@ -56,13 +56,13 @@
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-crm-outreach-draft.md",
-        "size": 2996,
-        "sha256": "ec0160f19abb42bdcf62a02e802f92bc39e37862d6efaa43fb75dadd74acf32f"
+        "size": 3000,
+        "sha256": "77d2eac04b4eab1f61a194afd2892f8f00eb525cca7fce8777fee216141882ec"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-cross-machine-bridge.md",
-        "size": 3079,
-        "sha256": "323a0da6380ebb90b041a5c0157df781a0bc653b2bdfa71cfa3242d41f97225c"
+        "size": 3075,
+        "sha256": "1d2ae11bb83bd13696a8d9e2bc4e5f57451ec2a1d772162a29a22ab114a930ae"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-docs-runbook.md",
@@ -82,7 +82,7 @@
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-email-automation-builder.md",
         "size": 3105,
-        "sha256": "b7ff9d37165546b2a476551969211c96f21594bf930a70cdb8f1be3642c09436"
+        "sha256": "e5b9dc5f9fd1ae9b545e6c7c46f7017e9f737a05987d9485a3f343a617b28695"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-email-triage.md",
@@ -97,7 +97,7 @@
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-finance-digest.md",
         "size": 3096,
-        "sha256": "66ce6f2a21d96a634b6b546796bb63183c18e7a9abca45451658e5128ab2a7c9"
+        "sha256": "eeea47b84972eddd3ad6fa07938ea4dab6a3561d2fe9c7db2f327e2e73b3e0bf"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-github-hygiene.md",
@@ -107,7 +107,7 @@
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-github-remediator.md",
         "size": 3190,
-        "sha256": "cfdf626b92291dca5eb05422dda70d266ceeb7e102de01375a1debc79eba4435"
+        "sha256": "f0880f6ecc4e1c957c62d67f6b2be775e836a6484a38e094abdb3c58d47ea740"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-health-sentinel.md",
@@ -122,7 +122,7 @@
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-legacy-agent-adapter.md",
         "size": 3586,
-        "sha256": "7e636cddd4aa8635c8019d7ab3fc2e2b4448140d47995fd944c6511bf4b7df3e"
+        "sha256": "37d6a59769277ebefee9a4cd611da30fcb6b86f74596ebdcab42ae6d4df6b1b8"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-market-opportunity.md",
@@ -131,8 +131,8 @@
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-media-company-ops.md",
-        "size": 3060,
-        "sha256": "e6cef88a7d5811a2e2d9bd7f0d7e8d515625924bf1b11317e06eca238e2c266e"
+        "size": 3064,
+        "sha256": "77930f3342eee7f8601a4d9a5eb33ea33c63096fa93438e1ae94f567be2f036b"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-overseer-router.md",
@@ -141,8 +141,8 @@
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-personal-boundary-gate.md",
-        "size": 3043,
-        "sha256": "cf53ca076cbcaddb4876025791e20dba7a0393ce3c4937cec87e3e826f1dd69a"
+        "size": 3047,
+        "sha256": "af02d55f49c0090343aaec4c234d734fa41f248faddbb710a45167b593b518de"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-platform-intel.md",
@@ -167,7 +167,7 @@
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-sandbox-agent-sandbox.md",
         "size": 3108,
-        "sha256": "c1025dd5241616c9dc3403f6603c7974a6c9230e60db8764ea10a95b9674b58f"
+        "sha256": "d3e41ba0a6659d06d800736b00ef150ed5fd68bf65b78d20b635eb1af88b6f04"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-security-watchtower.md",
@@ -176,8 +176,8 @@
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-social-media-company.md",
-        "size": 3013,
-        "sha256": "8352862ba2bcf81335460350f9b7db644b70fd77d86337d4be205a304ce3b8fe"
+        "size": 3017,
+        "sha256": "9eff84fc2cb875731df19b382395f8f988db5899f8da2a9efde99572cd95b48c"
       },
       {
         "path": "agent-profiles/agent-profile-library/references/coordinator-agent-source-collector.md",
@@ -207,7 +207,7 @@
     "description": "Use when user asks coordinator/Hermes to reason about, design, route, compare, or build across agent gateway, sandbox agent, legacy agent, Claude Code, Codex, OpenCode, Hermes, Telegram gateways, dedicated agents, credentials/connectors, crons, or AI-stack governance. Acts as coordinator's internal specialist advisor before architecture decisions.",
     "category": "agent-profiles",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "agent-profiles/agent-stack-systems-architect",
     "skill_file": "agent-profiles/agent-stack-systems-architect/SKILL.md",
     "support_files": [
@@ -270,10 +270,10 @@
   {
     "name": "macos-computer-use",
     "title": "Macos Computer Use",
-    "description": "Drive the macOS desktop in the background — screenshots, mouse, keyboard, scroll, drag — without stealing the user's cursor, keyboard focus, or Space. Works with any tool-capable model. Load this skill whenever the `computer_use` tool is available.",
+    "description": "Drive the macOS desktop in the background \u2014 screenshots, mouse, keyboard, scroll, drag \u2014 without stealing the user's cursor, keyboard focus, or Space. Works with any tool-capable model. Load this skill whenever the `computer_use` tool is available.",
     "category": "apple",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "apple/macos-computer-use",
     "skill_file": "apple/macos-computer-use/SKILL.md",
     "support_files": [
@@ -295,7 +295,7 @@
     "description": "Delegate coding tasks to Claude Code (Anthropic's CLI agent). Use for building features, refactoring, PR reviews, and iterative coding. Requires the claude CLI installed.",
     "category": "autonomous-ai-agents",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "autonomous-ai-agents/claude-code",
     "skill_file": "autonomous-ai-agents/claude-code/SKILL.md",
     "support_files": [
@@ -317,7 +317,7 @@
     "description": "Delegate coding tasks to OpenAI Codex CLI agent. Use for building features, refactoring, PR reviews, and batch issue fixing. Requires the codex CLI and a git repository.",
     "category": "autonomous-ai-agents",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "autonomous-ai-agents/codex",
     "skill_file": "autonomous-ai-agents/codex/SKILL.md",
     "support_files": [
@@ -344,7 +344,7 @@
     "description": "Use Goose (block-goose-cli) as the user's local AI agent for code, workflows, research, and automation. Goose runs natively on local machine with CLI, TUI, and session support. Integrates with 15+ providers via ACP and 70+ MCP extensions.",
     "category": "autonomous-ai-agents",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "autonomous-ai-agents/goose-cli-agent",
     "skill_file": "autonomous-ai-agents/goose-cli-agent/SKILL.md",
     "support_files": [
@@ -373,10 +373,10 @@
   {
     "name": "hermes-agent",
     "title": "Hermes Agent",
-    "description": "Complete guide to using and extending Hermes Agent — CLI usage, setup, configuration, spawning additional agents, gateway platforms, skills, voice, tools, profiles, and a concise contributor reference. Load this skill when helping users configure Hermes, troubleshoot issues, spawn agent instances, or make code contributions.",
+    "description": "Complete guide to using and extending Hermes Agent \u2014 CLI usage, setup, configuration, spawning additional agents, gateway platforms, skills, voice, tools, profiles, and a concise contributor reference. Load this skill when helping users configure Hermes, troubleshoot issues, spawn agent instances, or make code contributions.",
     "category": "autonomous-ai-agents",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "autonomous-ai-agents/hermes-agent",
     "skill_file": "autonomous-ai-agents/hermes-agent/SKILL.md",
     "support_files": [
@@ -408,7 +408,7 @@
     "description": "Use when delegating repo work to Google Jules, Google's autonomous coding agent. Covers GitHub access, plan-first browser/CLI/API workflows, AGENTS.md guardrails, safe user routing, and red lines for cloud VM coding agents.",
     "category": "autonomous-ai-agents",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "autonomous-ai-agents/jules",
     "skill_file": "autonomous-ai-agents/jules/SKILL.md",
     "support_files": [
@@ -545,7 +545,7 @@
   {
     "name": "baoyu-article-illustrator",
     "title": "Baoyu Article Illustrator",
-    "description": "Article illustrations: type × style × palette consistency.",
+    "description": "Article illustrations: type \u00d7 style \u00d7 palette consistency.",
     "category": "creative",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -717,7 +717,7 @@
   {
     "name": "baoyu-comic",
     "title": "Baoyu Comic",
-    "description": "Knowledge comics (知识漫画): educational, biography, tutorial.",
+    "description": "Knowledge comics (\u77e5\u8bc6\u6f2b\u753b): educational, biography, tutorial.",
     "category": "creative",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -894,7 +894,7 @@
   {
     "name": "baoyu-infographic",
     "title": "Baoyu Infographic",
-    "description": "Infographics: 21 layouts x 21 styles (信息图, 可视化).",
+    "description": "Infographics: 21 layouts x 21 styles (\u4fe1\u606f\u56fe, \u53ef\u89c6\u5316).",
     "category": "creative",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -1142,7 +1142,7 @@
   {
     "name": "comfyui",
     "title": "Comfyui",
-    "description": "Generate images, video, and audio with ComfyUI — install, launch, manage nodes/models, run workflows with parameter injection. Uses the official comfy-cli for lifecycle and direct REST/WebSocket API for execution.",
+    "description": "Generate images, video, and audio with ComfyUI \u2014 install, launch, manage nodes/models, run workflows with parameter injection. Uses the official comfy-cli for lifecycle and direct REST/WebSocket API for execution.",
     "category": "creative",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -1520,7 +1520,7 @@
     "description": "54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.",
     "category": "creative",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "creative/popular-web-designs",
     "skill_file": "creative/popular-web-designs/SKILL.md",
     "support_files": [
@@ -1804,7 +1804,7 @@
   {
     "name": "pretext",
     "title": "Pretext",
-    "description": "Use when building creative browser demos with @chenglou/pretext — DOM-free text layout for ASCII art, typographic flow around obstacles, text-as-geometry games, kinetic typography, and text-powered generative art. Produces single-file HTML demos by default.",
+    "description": "Use when building creative browser demos with @chenglou/pretext \u2014 DOM-free text layout for ASCII art, typographic flow around obstacles, text-as-geometry games, kinetic typography, and text-powered generative art. Produces single-file HTML demos by default.",
     "category": "creative",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -1853,7 +1853,7 @@
   {
     "name": "touchdesigner-mcp",
     "title": "Touchdesigner MCP",
-    "description": "Control a running TouchDesigner instance via twozero MCP — create operators, set parameters, wire connections, execute Python, build real-time visuals. 36 native tools.",
+    "description": "Control a running TouchDesigner instance via twozero MCP \u2014 create operators, set parameters, wire connections, execute Python, build real-time visuals. 36 native tools.",
     "category": "creative",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -2077,7 +2077,7 @@
     "description": "Govern what gets cloned to the user's local machine. Enforces the rule that repos are not cloned unless they pass evaluation or are explicitly requested. Prevents disk bloat, drift, and \"I'll look at it later\" accumulation.",
     "category": "github",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "github/clone-governance",
     "skill_file": "github/clone-governance/SKILL.md",
     "support_files": []
@@ -2155,7 +2155,7 @@
     "description": "GitHub PR lifecycle: branch, commit, open, CI, merge.",
     "category": "github",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "github/github-pr-workflow",
     "skill_file": "github/github-pr-workflow/SKILL.md",
     "support_files": [
@@ -2189,10 +2189,10 @@
   {
     "name": "github-repo-intake",
     "title": "Github Repo Intake",
-    "description": "Track, clone, and integrate GitHub repos user sends across sessions. Maintain a living master inventory. Ensure repos are cloned, analyzed, and queued for integration — never left as \"research prompts\" or SKILL.md wrappers only.",
+    "description": "Track, clone, and integrate GitHub repos user sends across sessions. Maintain a living master inventory. Ensure repos are cloned, analyzed, and queued for integration \u2014 never left as \"research prompts\" or SKILL.md wrappers only.",
     "category": "github",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "github/github-repo-intake",
     "skill_file": "github/github-repo-intake/SKILL.md",
     "support_files": [
@@ -2269,7 +2269,7 @@
     "description": "Clone/create/fork repos; manage remotes, releases.",
     "category": "github",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "github/github-repo-management",
     "skill_file": "github/github-repo-management/SKILL.md",
     "support_files": [
@@ -2288,10 +2288,10 @@
   {
     "name": "repo-evaluation",
     "title": "Repo Evaluation",
-    "description": "Evaluate a GitHub repo for fit with the user's 2026 stack and life direction. Produces a verdict (ADOPT / HOLD / REJECT) with explicit reasoning, integration path, and blockers. Never leaves a repo as \"maybe\" — always decide.",
+    "description": "Evaluate a GitHub repo for fit with the user's 2026 stack and life direction. Produces a verdict (ADOPT / HOLD / REJECT) with explicit reasoning, integration path, and blockers. Never leaves a repo as \"maybe\" \u2014 always decide.",
     "category": "github",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "github/repo-evaluation",
     "skill_file": "github/repo-evaluation/SKILL.md",
     "support_files": [
@@ -2313,7 +2313,7 @@
     "description": "MCP client: connect servers, register tools (stdio/HTTP).",
     "category": "mcp",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "mcp/native-mcp",
     "skill_file": "mcp/native-mcp/SKILL.md",
     "support_files": []
@@ -2368,7 +2368,7 @@
     "description": "Fetch YouTube video transcripts and transform them into structured content (chapters, summaries, threads, blog posts). Use when the user shares a YouTube URL or video link, asks to summarize a video, requests a transcript, or wants to extract and reformat content from any YouTube video.",
     "category": "media",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "media/youtube-content",
     "skill_file": "media/youtube-content/SKILL.md",
     "support_files": [
@@ -2565,8 +2565,8 @@
       },
       {
         "path": "mlops/inference/outlines/references/json-generation.md",
-        "size": 14935,
-        "sha256": "755bb8def551d0e03da4d039d08b7aecee60d8b6033d82f77dac61a63fff4927"
+        "size": 14933,
+        "sha256": "1794f1649a3bcc514eea30699f8fd71ea742c6382bda63da9263e09996c6e6cd"
       }
     ]
   },
@@ -2797,7 +2797,7 @@
     "description": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.",
     "category": "productivity",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "productivity/google-workspace",
     "skill_file": "productivity/google-workspace/SKILL.md",
     "support_files": [
@@ -2906,7 +2906,7 @@
     "description": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
     "category": "productivity",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "productivity/ocr-and-documents",
     "skill_file": "productivity/ocr-and-documents/SKILL.md",
     "support_files": [
@@ -2972,7 +2972,7 @@
   {
     "name": "teams-meeting-pipeline",
     "title": "Teams Meeting Pipeline",
-    "description": "Operate the Teams meeting summary pipeline via Hermes CLI — summarize meetings, inspect pipeline status, replay jobs, manage Microsoft Graph subscriptions.",
+    "description": "Operate the Teams meeting summary pipeline via Hermes CLI \u2014 summarize meetings, inspect pipeline status, replay jobs, manage Microsoft Graph subscriptions.",
     "category": "productivity",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -3003,7 +3003,7 @@
     "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
     "category": "research",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "research/blogwatcher",
     "skill_file": "research/blogwatcher/SKILL.md",
     "support_files": [
@@ -3017,10 +3017,10 @@
   {
     "name": "llm-wiki",
     "title": "LLM Wiki",
-    "description": "Karpathy's LLM Wiki — build and maintain a persistent, interlinked markdown knowledge base. Ingest sources, query compiled knowledge, and lint for consistency.",
+    "description": "Karpathy's LLM Wiki \u2014 build and maintain a persistent, interlinked markdown knowledge base. Ingest sources, query compiled knowledge, and lint for consistency.",
     "category": "research",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "research/llm-wiki",
     "skill_file": "research/llm-wiki/SKILL.md",
     "support_files": []
@@ -3031,7 +3031,7 @@
     "description": "Query Polymarket: markets, prices, orderbooks, history.",
     "category": "research",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "research/polymarket",
     "skill_file": "research/polymarket/SKILL.md",
     "support_files": [
@@ -3055,7 +3055,7 @@
   {
     "name": "research-paper-writing",
     "title": "Research Paper Writing",
-    "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+    "description": "Write ML papers for NeurIPS/ICML/ICLR: design\u2192submit.",
     "category": "research",
     "level": "optional",
     "safety_status": "direct-public-sanitized",
@@ -3326,7 +3326,7 @@
     "description": "X/Twitter via xurl CLI: post, search, DM, media, v2 API.",
     "category": "social-media",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "social-media/xurl",
     "skill_file": "social-media/xurl/SKILL.md",
     "support_files": []
@@ -3337,7 +3337,7 @@
     "description": "Route user work across coordinator/Hermes, Goose, Codex, Claude Code/Opus, VS Code, and agent gateway. Use before any non-trivial user work to decide team routing; also use whenever user says \"all hands\", \"use Goose\", \"use Codex\", \"use Claude Code\", \"VS Code\", \"integrate agents\", or asks who should do what. Solo coordinator execution is only for tiny, read-only, or directly verifiable actions.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/ai-agent-routing",
     "skill_file": "software-development/ai-agent-routing/SKILL.md",
     "support_files": [
@@ -3366,10 +3366,10 @@
   {
     "name": "ai-orchestration-kernel",
     "title": "AI Orchestration Kernel",
-    "description": "Hermes/coordinator-native operating doctrine for the user's stack: intake → plan → route → execute → verify → GitHub closeout → lessons → handoff. Use for any non-trivial user task, orchestration request, GitHub-applicable work, or correction to coordinator behavior.",
+    "description": "Hermes/coordinator-native operating doctrine for the user's stack: intake \u2192 plan \u2192 route \u2192 execute \u2192 verify \u2192 GitHub closeout \u2192 lessons \u2192 handoff. Use for any non-trivial user task, orchestration request, GitHub-applicable work, or correction to coordinator behavior.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/ai-orchestration-kernel",
     "skill_file": "software-development/ai-orchestration-kernel/SKILL.md",
     "support_files": [
@@ -3445,8 +3445,8 @@
       },
       {
         "path": "software-development/ai-orchestration-kernel/references/premium-product-readiness-war-room.md",
-        "size": 4655,
-        "sha256": "198399067191025050e859e14447d71526599fe3471bcb1271114d9881fec195"
+        "size": 4657,
+        "sha256": "bc84bcdfb76b2452c1ad3e329c05da26b0311ad868710cc0527d9848dc9669d0"
       },
       {
         "path": "software-development/ai-orchestration-kernel/references/public-ai-ai-operator-buyer-pilot-readiness-2026-05-13.md",
@@ -3470,8 +3470,8 @@
       },
       {
         "path": "software-development/ai-orchestration-kernel/references/research-to-codex-project-brief.md",
-        "size": 4032,
-        "sha256": "f0db43002954cb8f94e7077cff3ef3ab576fcbcca30cbb92218585b2f168e18e"
+        "size": 4034,
+        "sha256": "39029a1c35f396fef9320e457a5be31169e3c6411536560db4a3ac84fadd66e8"
       },
       {
         "path": "software-development/ai-orchestration-kernel/references/same-day-safe-automation-workpack-2026-05-13.md",
@@ -3510,8 +3510,8 @@
       },
       {
         "path": "software-development/ai-orchestration-kernel/references/telegram-remote-device-artifact-delivery-2026-05-26.md",
-        "size": 2094,
-        "sha256": "31fb94eeb28644da24bdcebd8b436292fc77cab0cd34482c76ea8af3b8a9a0f1"
+        "size": 2096,
+        "sha256": "8f3920c9adb22f2a3dcd48fc5698981aae35e9cf526563095a5654350796c1ab"
       },
       {
         "path": "software-development/ai-orchestration-kernel/references/user/templates/codex-project-seed-template.md",
@@ -3531,7 +3531,7 @@
     "description": "Execute a complete system overhaul for the user's AI OS. Used when user says \"complete overhaul,\" \"tailor to my future,\" or wants to reorient the entire stack around a new life direction. Produces a plan, executes cleanup, creates new skills, and archives obsolete systems.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/ai-os-overhaul",
     "skill_file": "software-development/ai-os-overhaul/SKILL.md",
     "support_files": []
@@ -3542,7 +3542,7 @@
     "description": "Use when user needs Hermes/coordinator to recover, audit, diagnose, transfer, or rebuild durable knowledge and operations for the user stack. Umbrella for knowledge-history extraction, Hermes Knowledge packs, read-only stack audits, doctrine propagation, secret/restart routing, agent gateway/legacy agent runtime recovery, Telegram bridge triage, and surgical Mac cleanup.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/ai-stack-recovery",
     "skill_file": "software-development/ai-stack-recovery/SKILL.md",
     "support_files": [
@@ -3583,8 +3583,8 @@
       },
       {
         "path": "software-development/ai-stack-recovery/references/user.md",
-        "size": 6937,
-        "sha256": "96ac002d1d565c6b62566a24ce5f85d9478d55c2d6a4edd7863c692c4f6aa41d"
+        "size": 6939,
+        "sha256": "da2cd12ada63b393e83b875f31050aa4a9e56171fde1d185e3f33d6d77efabc2"
       }
     ]
   },
@@ -3594,7 +3594,7 @@
     "description": "Support the user's daily YouTube video habit and Instagram presence. Review scripts, suggest titles/thumbnails, track content calendar, extract reusable frameworks from transcripts. Never posts without approval. the user's voice is sacred.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/content-pipeline",
     "skill_file": "software-development/content-pipeline/SKILL.md",
     "support_files": [
@@ -3642,7 +3642,7 @@
     "description": "Manage the user's Desktop project folder lifecycle. Create ACTIVE/ARCHIVE/INBOX structure. Contain new projects in dated folders. Archive dead projects quarterly. Prevent desktop chaos and decision fatigue.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/desktop-project-containment",
     "skill_file": "software-development/desktop-project-containment/SKILL.md",
     "support_files": []
@@ -3650,10 +3650,10 @@
   {
     "name": "goal-orchestrator",
     "title": "Goal Orchestrator",
-    "description": "The core \"drop goal → execute\" pipeline for the user's AI OS. Use whenever user drops a new goal, task, or project. Structures intent into plans, delegates to specialist agents, tracks execution, and reports back. coordinator owns the outcome: use tools/delegates/builders to get working proof, not endless planning.",
+    "description": "The core \"drop goal \u2192 execute\" pipeline for the user's AI OS. Use whenever user drops a new goal, task, or project. Structures intent into plans, delegates to specialist agents, tracks execution, and reports back. coordinator owns the outcome: use tools/delegates/builders to get working proof, not endless planning.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/goal-orchestrator",
     "skill_file": "software-development/goal-orchestrator/SKILL.md",
     "support_files": [
@@ -3695,7 +3695,7 @@
     "description": "Author in-repo SKILL.md: frontmatter, validator, structure.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/hermes-skill-authoring",
     "skill_file": "software-development/hermes-skill-authoring/SKILL.md",
     "support_files": [
@@ -3709,10 +3709,10 @@
   {
     "name": "knowledge-curator",
     "title": "Knowledge Curator",
-    "description": "Capture every framework, decision, and learning into the user's persistent knowledge base. Synthesize patterns across sessions. Make knowledge searchable and reusable. Proactive: \"You said X in March and Y in May — here's the pattern.\"",
+    "description": "Capture every framework, decision, and learning into the user's persistent knowledge base. Synthesize patterns across sessions. Make knowledge searchable and reusable. Proactive: \"You said X in March and Y in May \u2014 here's the pattern.\"",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/knowledge-curator",
     "skill_file": "software-development/knowledge-curator/SKILL.md",
     "support_files": [
@@ -3740,7 +3740,7 @@
     "description": "Use when the user's request is a good fit for Odysseus: local Kimi/Moonshot chat, prompt/model comparison, research drafts, documents, or agent dry-run plans. Generate a paste-ready Odysseus prompt for user and keep real execution routed through coordinator, Claude Code, Codex, or Goose.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/odysseus-local-workbench",
     "skill_file": "software-development/odysseus-local-workbench/SKILL.md",
     "support_files": []
@@ -3751,7 +3751,7 @@
     "description": "coordinator as the user's business coach, personal coach, and accountability partner. Provides daily insights from transcripts and social signals. Pattern recognition, hard truths, and alignment checks. Never fluffy. Always evidence-based. No monetization advice. 30-year game patience.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/operator-coach",
     "skill_file": "software-development/operator-coach/SKILL.md",
     "support_files": [
@@ -3784,7 +3784,7 @@
     "description": "Use when user gives coordinator/Hermes any request: decide whether it deserves its own project container, route work into an existing or new project folder, create a Desktop-accessible copy, keep editable folders unzipped until final freeze, and backfill historical Hermes work into project records.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/project-containment",
     "skill_file": "software-development/project-containment/SKILL.md",
     "support_files": [
@@ -3841,7 +3841,7 @@
     "description": "Use when user fully completes a major project/system and wants it locked for future use, maintenance, routing, growth, and evolution by turning it into a dedicated Project Guardian lane or Hermes profile-agent under coordinator orchestration.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/project-guardianization",
     "skill_file": "software-development/project-guardianization/SKILL.md",
     "support_files": [
@@ -3863,7 +3863,7 @@
     "description": "Use when user asks coordinator/Hermes to write, fix, adapt, compress, or audit a prompt for Codex, Claude Code, agent gateway, ChatGPT, Claude, image/video tools, workflow tools, or any other AI system. Converts rough intent into one paste-ready, tool-specific prompt with scope, red lines, validation, and stop conditions.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/prompt-master",
     "skill_file": "software-development/prompt-master/SKILL.md",
     "support_files": [
@@ -3905,7 +3905,7 @@
     "description": "Use whenever user sends any idea, goal, money-making idea, content dump, life/business request, shiny object, or future project. Routes it through the user's 10-year public reconstruction lane: proof, people, ethical cash, capability, support, later, or blocked.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/public-reconstruction-router",
     "skill_file": "software-development/public-reconstruction-router/SKILL.md",
     "support_files": [
@@ -4060,10 +4060,10 @@
   {
     "name": "requesting-code-review",
     "title": "Requesting Code Review",
-    "description": "Pre-commit verification pipeline — static security scan, baseline-aware quality gates, independent reviewer subagent, and auto-fix loop. Use after code changes and before committing, pushing, or opening a PR.",
+    "description": "Pre-commit verification pipeline \u2014 static security scan, baseline-aware quality gates, independent reviewer subagent, and auto-fix loop. Use after code changes and before committing, pushing, or opening a PR.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/requesting-code-review",
     "skill_file": "software-development/requesting-code-review/SKILL.md",
     "support_files": [
@@ -4114,8 +4114,8 @@
       },
       {
         "path": "software-development/requesting-code-review/references/public-hermes-skill-library-readiness.md",
-        "size": 3740,
-        "sha256": "648c0b954b81e3d22a447916cad59a62424e3cac28fc50b9462f7958e70b4805"
+        "size": 3743,
+        "sha256": "08b518c06b57ea0aed8da2df7dc2d2c39d9a0f633ef888e7d4506aa3283b4c44"
       },
       {
         "path": "software-development/requesting-code-review/references/public-starter-kit-repo-release-gate-2026-06-13.md",
@@ -4160,7 +4160,7 @@
     "description": "Use when user needs coordinator/Hermes to review plans or finished changes, coordinate Codex/Claude reviewer loops, classify dirty repo state, validate source safely, and close GitHub work without leaking secrets or pushing runtime junk.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/review-closeout",
     "skill_file": "software-development/review-closeout/SKILL.md",
     "support_files": [
@@ -4402,7 +4402,7 @@
     "description": "Push back on complexity, scope creep, and shiny-object syndrome. Enforce the user's red lines and the 30-year game patience. Ask \"what can we remove?\" before adding anything. Protect the simple life. Every addition requires a removal.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/simplicity-guardian",
     "skill_file": "software-development/simplicity-guardian/SKILL.md",
     "support_files": [
@@ -4429,7 +4429,7 @@
     "description": "Monitor the user's Instagram and YouTube presence. Generate daily social signal digests. Track follower growth, content performance, and trend alignment. No login required. No automated actions. Read-only business signal.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/social-listener",
     "skill_file": "software-development/social-listener/SKILL.md",
     "support_files": [
@@ -4484,7 +4484,7 @@
     "description": "Monitor the user's local machine stack health. Focus on what matters: disk space, Hermes gateway, agent gateway gateway, LightRAG, and essential crons. Silent fixes when safe. Escalate when not. No generic noise. Green = silent.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/system-health",
     "skill_file": "software-development/system-health/SKILL.md",
     "support_files": [
@@ -4552,7 +4552,7 @@
     "description": "Use on every user request as coordinator' default intake gate. Apply systems thinking: route across complementary AI models/tools, iterate build -> review -> fix -> verify until PASS or true hard-block; never return partial as done.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/systems-thinking-default",
     "skill_file": "software-development/systems-thinking-default/SKILL.md",
     "support_files": []
@@ -4563,7 +4563,7 @@
     "description": "Use when user asks for a team/council/all-hands review of results, plans, closeouts, launches, or options. Every member receives the full result set and reviews the whole thing from their own perspective; do not split the packet into isolated fragments.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/team-review",
     "skill_file": "software-development/team-review/SKILL.md",
     "support_files": [
@@ -4617,7 +4617,7 @@
     "description": "Write implementation plans: bite-sized tasks, paths, code.",
     "category": "software-development",
     "level": "intermediate",
-    "safety_status": "generalized-from-private-workflow",
+    "safety_status": "public-safe-workflow",
     "install_path": "software-development/writing-plans",
     "skill_file": "software-development/writing-plans/SKILL.md",
     "support_files": [

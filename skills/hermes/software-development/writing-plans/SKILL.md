@@ -4,7 +4,7 @@ description: 'Write implementation plans: bite-sized tasks, paths, code.'
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Writing Plans

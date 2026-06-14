@@ -6,7 +6,7 @@ description: Use when user fully completes a major project/system and wants it l
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Project Guardianization

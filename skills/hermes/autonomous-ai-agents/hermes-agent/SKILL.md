@@ -7,7 +7,7 @@ description: Complete guide to using and extending Hermes Agent — CLI usage, s
 category: autonomous-ai-agents
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Hermes Agent

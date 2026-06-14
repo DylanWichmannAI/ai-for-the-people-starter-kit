@@ -6,7 +6,7 @@ description: Evaluate a GitHub repo for fit with the user's 2026 stack and life 
 category: github
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Repo Evaluation

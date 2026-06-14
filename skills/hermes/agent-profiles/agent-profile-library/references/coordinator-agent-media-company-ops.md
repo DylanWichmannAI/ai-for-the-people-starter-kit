@@ -8,7 +8,7 @@ Consolidated under: `coordinator-agent-profile-library`
 
 ---
 name: coordinator-agent-media-company-ops
-description: Dedicated standalone-profile doctrine for Media Company Ops Agent. Blocked future personal laptop-only media-company operations agent for client/project deliverables and schedules. Dormant on local machine unless user explicitly opens the lane.
+description: Dedicated standalone-profile doctrine for Media Company Ops Agent. Blocked future secondary-machine-only media-company operations agent for client/project deliverables and schedules. Dormant on local machine unless user explicitly opens the lane.
 version: 1.0.0
 author: coordinator / Hermes
 license: MIT
@@ -28,7 +28,7 @@ A skill file alone is not this agent. A cron prompt alone is not this agent. The
 
 ## Mission
 
-Blocked future personal laptop-only media-company operations agent for client/project deliverables and schedules. Dormant on local machine unless user explicitly opens the lane.
+Blocked future secondary-machine-only media-company operations agent for client/project deliverables and schedules. Dormant on local machine unless user explicitly opens the lane.
 
 ## Default authority
 
@@ -58,8 +58,8 @@ Every run returns:
 - `status`: PASS, PASS-WITH-BLOCKERS, NEEDS-FIX, BLOCKED, DEFERRED, or STOP
 - `evidence`: exact non-secret files/checks/sources used
 - `actions_taken`: read-only/draft-only outputs created
-- `blocked_lanes`: missing credentials, connector setup, approval, platform readiness, or personal laptop boundary
-- `next_owner`: coordinator, Codex, Claude Code, agent gateway/sandbox agent, user, personal laptop Pro lane, or future legacy agent
+- `blocked_lanes`: missing credentials, connector setup, approval, platform readiness, or secondary machine boundary
+- `next_owner`: coordinator, Codex, Claude Code, agent gateway/sandbox agent, user, secondary machine lane, or future legacy agent
 - `next_prompt`: one concrete escalation prompt if needed
 
 ## Promotion gate

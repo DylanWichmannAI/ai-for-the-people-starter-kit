@@ -6,7 +6,7 @@ description: Use when delegating repo work to Google Jules, Google's autonomous 
 category: autonomous-ai-agents
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Jules

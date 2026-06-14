@@ -6,7 +6,7 @@ description: Pre-commit verification pipeline — static security scan, baseline
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Requesting Code Review

@@ -7,7 +7,7 @@ description: Use when user asks coordinator/Hermes to write, fix, adapt, compres
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Prompt Master

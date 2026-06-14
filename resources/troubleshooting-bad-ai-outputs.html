@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
   <meta name="generator" content="pandoc" />
@@ -195,9 +195,27 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #111; color: #
 table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
 th, td { border: 1px solid #d8d2c5; padding: 0.45rem; vertical-align: top; }
 hr { border: 0; border-top: 1px solid #d8d2c5; margin: 2rem 0; }
+.resource-nav {
+  border: 1px solid #d8d2c5;
+  background: #fff;
+  border-radius: 18px;
+  padding: 1rem;
+  margin: 0 0 1.6rem;
+}
+.resource-nav.bottom { margin: 2rem 0 0; }
+.resource-nav p { margin: 0.3rem 0; }
+.resource-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.resource-actions a {
+  border: 1px solid #c9c1b2;
+  border-radius: 999px;
+  padding: 0.35rem 0.65rem;
+  text-decoration: none;
+  background: #f8f5ed;
+}
 @page { margin: 18mm 16mm; }
 @media print {
   body { background: #fff; padding: 0; }
+  .resource-nav { break-inside: avoid; }
   h1 { page-break-after: avoid; }
   h2, h3 { page-break-after: avoid; }
   pre, blockquote, table { page-break-inside: avoid; }
@@ -206,53 +224,22 @@ hr { border: 0; border-top: 1px solid #d8d2c5; margin: 2rem 0; }
 
 </head>
 <body>
+<nav class="resource-nav" aria-label="Resource navigation">
+  <p><strong>Troubleshooting Bad AI Outputs</strong></p>
+  <p>How to fix generic, risky, too-long, hallucinated, or hard-to-judge AI answers by fixing the workflow.</p>
+  <div class="resource-actions">
+<a href="/aiforthepeople">Back to AI for the People</a>
+<a href="/resources/troubleshooting-bad-ai-outputs.pdf">Download PDF</a>
+<a href="/resources/troubleshooting-bad-ai-outputs.md">Download Markdown</a>
+<a href="/resources/public-faq-boundaries.html">Previous resource</a>
+  </div>
+</nav>
 <header id="title-block-header">
 <h1 class="title">Troubleshooting Bad AI Outputs</h1>
 </header>
 <h1 id="troubleshooting-bad-ai-outputs">Troubleshooting Bad AI
 Outputs</h1>
 <p>If the AI answer is bad, fix the system.</p>
-<h2 id="how-to-use-this-download">How to use this download</h2>
-<p>Use this resource for: How to fix generic, risky, too-long,
-hallucinated, or hard-to-judge AI answers by fixing the workflow.</p>
-<ul>
-<li>If you are new, start with the 20-Minute AI Starter Workflow, then
-use the full book and workbook as your main path.</li>
-<li>Keep the Owner Approval Gates Checklist nearby before acting on
-anything risky.</li>
-<li>Use PDF for reading/printing, HTML for browser reading, and
-Markdown/TXT for AI study sources where available.</li>
-<li>Treat AI outputs as drafts. Use PASS / HOLD before money, accounts,
-public posts, deletes, deploys, customer/private data, code changes, or
-regulated claims.</li>
-</ul>
-<h2 id="optional-learn-it-with-notebooklm">Optional: learn it with
-NotebookLM</h2>
-<p>NotebookLM is a third-party Google tool. If you use it, upload only
-public DWAI downloads or copied public resource URLs. Do not upload
-private notes, secrets, customer data, account screenshots, or completed
-workbook pages.</p>
-<ol type="1">
-<li>Create or open a NotebookLM notebook.</li>
-<li>Add the public DWAI PDFs, Markdown files, or public resource page
-URLs as sources.</li>
-<li>Ask NotebookLM: "Using only these DWAI sources, explain the path in
-plain English, make me a 7-day study plan, quiz me, and flag anything
-involving secrets, accounts, money, public posting, deletion,
-deployment, customer or private data, code changes, or regulated claims
-as HOLD."</li>
-<li>If your NotebookLM account has <strong>Video Overview</strong>,
-generate one for a video-style walkthrough. If Video Overview is not
-available, use Audio Overview, briefing docs, study guides, or
-source-grounded Q&amp;A instead.</li>
-<li>Check NotebookLM's answer against the source citations before
-acting. AI study aids are drafts, not owner approval.</li>
-</ol>
-<p>Do <strong>not</strong> upload completed workbook pages, context
-cards, customer/private data, private business records, passwords, API
-keys, 2FA or recovery codes, medical, legal, financial, tax, crisis, or
-sensitive personal details unless you have intentionally replaced them
-with placeholders and accept the tool's data terms.</p>
 <h2 id="too-generic">Too generic</h2>
 <p>Add your audience, goal, examples, constraints, and output
 format.</p>
@@ -292,5 +279,57 @@ advice, tax advice, crisis support, regulated professional advice, or a
 guarantee of clarity, productivity, income, saved time, business
 results, jobs, clients, or any personal outcome. AI outputs are drafts.
 The owner approves risky action.</p>
+<hr />
+<h2 id="how-to-use-this-download">How to use this download</h2>
+<p>Use this resource for: How to fix generic, risky, too-long,
+hallucinated, or hard-to-judge AI answers by fixing the workflow.</p>
+<ul>
+<li>If you are new, start with the 20-Minute AI Starter Workflow, then
+use the full book and workbook as your main path.</li>
+<li>Keep the Owner Approval Checklist nearby before acting on anything
+risky.</li>
+<li>Use PDF for reading/printing, HTML for browser reading, and
+Markdown/TXT for AI study sources where available.</li>
+<li>Treat AI outputs as drafts. Use PASS / HOLD before money, accounts,
+public posts, deletes, deploys, customer/private data, code changes, or
+regulated claims.</li>
+</ul>
+<h2 id="optional-learn-it-with-notebooklm">Optional: learn it with
+NotebookLM</h2>
+<p>NotebookLM is a third-party Google tool. If you use it, upload only
+public DWAI downloads or copied public resource URLs. Do not upload
+private notes, secrets, customer data, account screenshots, or completed
+workbook pages.</p>
+<ol type="1">
+<li>Create or open a NotebookLM notebook.</li>
+<li>Add the public DWAI PDFs, Markdown files, or public resource page
+URLs as sources.</li>
+<li>Ask NotebookLM: "Using only these DWAI sources, explain the path in
+plain English, make me a 7-day study plan, quiz me, and flag anything
+involving secrets, accounts, money, public posting, deletion,
+deployment, customer or private data, code changes, or regulated claims
+as HOLD."</li>
+<li>If your NotebookLM account has <strong>Video Overview</strong>,
+generate one for a video-style walkthrough. If Video Overview is not
+available, use Audio Overview, briefing docs, study guides, or
+source-grounded Q&amp;A instead.</li>
+<li>Check NotebookLM's answer against the source citations before
+acting. AI study aids are drafts, not owner approval.</li>
+</ol>
+<p>Do <strong>not</strong> upload completed workbook pages, context
+cards, customer/private data, private business records, passwords, API
+keys, 2FA or recovery codes, medical, legal, financial, tax, crisis, or
+sensitive personal details unless you have intentionally replaced them
+with placeholders and accept the tool's data terms.</p>
+<nav class="resource-nav bottom" aria-label="Resource navigation">
+  <p><strong>Troubleshooting Bad AI Outputs</strong></p>
+  <p>How to fix generic, risky, too-long, hallucinated, or hard-to-judge AI answers by fixing the workflow.</p>
+  <div class="resource-actions">
+<a href="/aiforthepeople">Back to AI for the People</a>
+<a href="/resources/troubleshooting-bad-ai-outputs.pdf">Download PDF</a>
+<a href="/resources/troubleshooting-bad-ai-outputs.md">Download Markdown</a>
+<a href="/resources/public-faq-boundaries.html">Previous resource</a>
+  </div>
+</nav>
 </body>
 </html>

@@ -6,7 +6,7 @@ description: Push back on complexity, scope creep, and shiny-object syndrome. En
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Simplicity Guardian

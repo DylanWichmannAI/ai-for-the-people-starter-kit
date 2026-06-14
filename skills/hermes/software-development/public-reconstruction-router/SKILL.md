@@ -7,7 +7,7 @@ description: 'Use whenever user sends any idea, goal, money-making idea, content
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Public Reconstruction Router

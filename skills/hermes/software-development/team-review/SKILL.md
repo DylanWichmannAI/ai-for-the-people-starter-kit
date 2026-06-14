@@ -7,7 +7,7 @@ description: Use when user asks for a team/council/all-hands review of results, 
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Team Review

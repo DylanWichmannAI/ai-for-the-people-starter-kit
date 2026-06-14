@@ -4,7 +4,7 @@ description: 'MCP client: connect servers, register tools (stdio/HTTP).'
 category: mcp
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Native MCP

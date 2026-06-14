@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
+import hashlib
 import json
 import re
 import sys
@@ -75,6 +76,28 @@ else:
         errors.append('manifest points to missing skill files: ' + ', '.join(missing_on_disk[:10]))
     if len(manifest) != len(skill_files):
         errors.append(f'manifest count {len(manifest)} != SKILL.md count {len(skill_files)}')
+    for item in manifest:
+        if not isinstance(item, dict):
+            continue
+        for support in item.get('support_files') or []:
+            if not isinstance(support, dict):
+                errors.append(f"{item.get('name', '<unknown>')}: support_files entry is not an object")
+                continue
+            rel_support = support.get('path')
+            if not rel_support:
+                errors.append(f"{item.get('name', '<unknown>')}: support_files entry missing path")
+                continue
+            support_path = SKILL_ROOT / str(rel_support)
+            if not support_path.exists():
+                errors.append(f"{item.get('name', '<unknown>')}: support file missing: {rel_support}")
+                continue
+            data = support_path.read_bytes()
+            actual_size = len(data)
+            actual_sha = hashlib.sha256(data).hexdigest()
+            if support.get('size') != actual_size:
+                errors.append(f"{item.get('name', '<unknown>')}: support file size mismatch: {rel_support}")
+            if support.get('sha256') != actual_sha:
+                errors.append(f"{item.get('name', '<unknown>')}: support file sha256 mismatch: {rel_support}")
 
 if errors:
     print('SKILL_FRONTMATTER_FAIL')

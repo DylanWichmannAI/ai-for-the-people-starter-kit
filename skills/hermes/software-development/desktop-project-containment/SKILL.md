@@ -6,7 +6,7 @@ description: Manage the user's Desktop project folder lifecycle. Create ACTIVE/A
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Desktop Project Containment

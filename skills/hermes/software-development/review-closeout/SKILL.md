@@ -6,7 +6,7 @@ description: Use when user needs coordinator/Hermes to review plans or finished 
 category: software-development
 level: intermediate
 public: true
-safety_status: generalized-from-private-workflow
+safety_status: public-safe-workflow
 ---
 
 # Review Closeout
