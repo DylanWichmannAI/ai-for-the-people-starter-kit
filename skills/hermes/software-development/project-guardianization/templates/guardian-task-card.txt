@@ -1,0 +1,29 @@
+TASK CARD
+From: coordinator
+To: <Guardian Name>
+Project/System: <name>
+Mission: <exact task>
+Context: <why now>
+
+Allowed paths/surfaces:
+- ...
+
+Forbidden actions:
+- no raw secrets
+- no unapproved push/deploy/merge
+- no provider/account-security/DNS/payment mutation
+- no gateway/service restart
+- no destructive delete/cleanup
+- no public send/post
+- no paid/buyer ZIP before PASS gate
+
+Required output:
+- PASS/HOLD
+- evidence checked
+- files/surfaces affected
+- recommended executor if build work is needed
+- validation command/result
+- blockers and owner gates
+
+Stop condition:
+- stop at any red line, unknown authority boundary, missing source of truth, or failed validation gate

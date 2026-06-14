@@ -34,12 +34,14 @@ That split keeps the website clean and lets this repo become the workbook/toolbo
 6. Mark it `PASS`, `HOLD`, or `FIX` using [owner gates](templates/owner-gates.md).
 7. Copy one thing you learned into [your context card](templates/context-card.md).
 
+No Terminal path: click **Code → Download ZIP** on GitHub, unzip it, then open the Markdown files in `resources/`, `docs/`, `tracks/`, and `templates/`. You can still use the book, workbook, prompts, and owner gates without installing anything.
+
 ### If you cloned this repo
 
 Prerequisites: Git, a Bash-compatible shell, and `python3`. Windows users should use WSL or Git Bash.
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/DylanWichmannAI/ai-for-the-people-starter-kit.git
 cd ai-for-the-people-starter-kit
 scripts/verify.sh
 scripts/new-project.sh my-first-ai-system
@@ -61,9 +63,12 @@ Then follow [developer foundations](tracks/02-developer/01-local-project.md) and
 
 ### If you already run Hermes
 
-1. Inspect [the optional Hermes skills](skills/hermes/).
-2. Dry-run the installer: `scripts/install-hermes-skills.sh --dry-run`.
-3. Install only if you want these public DWAI skills in your own local Hermes profile.
+1. Browse [the optional Hermes skills](skills/hermes/) or the machine-readable [skill manifest](skills/hermes/manifest.json).
+2. Pick one category first. Start with `foundation/`, `software-development/systems-thinking-default`, `software-development/team-review`, or `software-development/requesting-code-review` before installing broad tool integrations.
+3. Dry-run the installer: `scripts/install-hermes-skills.sh --dry-run`.
+4. Install only if you want the categorized public skill library copied into your own local Hermes profile.
+
+The public Hermes pack currently contains 118 skills. It is optional and does not install private setup, credentials, crons, provider config, gateway config, or account connections.
 
 Hermes is not required for day one.
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
+import json
 import re
 import sys
 from pathlib import Path
@@ -7,9 +8,18 @@ try:
     import yaml
 except Exception:
     yaml = None
+
 ROOT = Path(__file__).resolve().parents[1]
-errors = []
-for path in sorted((ROOT / 'skills' / 'hermes').glob('*/SKILL.md')):
+SKILL_ROOT = ROOT / 'skills' / 'hermes'
+MANIFEST_PATH = SKILL_ROOT / 'manifest.json'
+errors: list[str] = []
+seen_names: set[str] = set()
+
+skill_files = sorted(SKILL_ROOT.rglob('SKILL.md'))
+if not skill_files:
+    errors.append('skills/hermes: no SKILL.md files found')
+
+for path in skill_files:
     text = path.read_text(encoding='utf-8')
     rel = path.relative_to(ROOT)
     if not text.startswith('---\n'):
@@ -35,14 +45,40 @@ for path in sorted((ROOT / 'skills' / 'hermes').glob('*/SKILL.md')):
         name = str(data.get('name', ''))
         if len(name) > 64 or not re.fullmatch(r'[a-z0-9][a-z0-9-]*', name):
             errors.append(f'{rel}: invalid name {name!r}')
+        if name in seen_names:
+            errors.append(f'{rel}: duplicate skill name {name!r}')
+        seen_names.add(name)
         desc = str(data.get('description', ''))
         if len(desc) > 1024:
             errors.append(f'{rel}: description too long')
     elif 'name:' not in frontmatter or 'description:' not in frontmatter:
         errors.append(f'{rel}: missing name/description markers and PyYAML unavailable')
+
+if not MANIFEST_PATH.exists():
+    errors.append('skills/hermes/manifest.json: missing')
+else:
+    try:
+        manifest = json.loads(MANIFEST_PATH.read_text(encoding='utf-8'))
+    except Exception as exc:
+        errors.append(f'skills/hermes/manifest.json: invalid JSON: {exc}')
+        manifest = []
+    if not isinstance(manifest, list):
+        errors.append('skills/hermes/manifest.json: expected list')
+        manifest = []
+    manifest_files = {item.get('skill_file') for item in manifest if isinstance(item, dict)}
+    actual_files = {str(path.relative_to(SKILL_ROOT)) for path in skill_files}
+    missing_from_manifest = sorted(actual_files - manifest_files)
+    missing_on_disk = sorted(str(item) for item in manifest_files - actual_files if item)
+    if missing_from_manifest:
+        errors.append('manifest missing skill files: ' + ', '.join(missing_from_manifest[:10]))
+    if missing_on_disk:
+        errors.append('manifest points to missing skill files: ' + ', '.join(missing_on_disk[:10]))
+    if len(manifest) != len(skill_files):
+        errors.append(f'manifest count {len(manifest)} != SKILL.md count {len(skill_files)}')
+
 if errors:
     print('SKILL_FRONTMATTER_FAIL')
     for error in errors:
         print('ERROR:', error)
     sys.exit(1)
-print('SKILL_FRONTMATTER_PASS')
+print(f'SKILL_FRONTMATTER_PASS {len(skill_files)} skills')

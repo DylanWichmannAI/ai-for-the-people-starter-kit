@@ -53,12 +53,29 @@ printf '3. Public-copy hygiene...\n'
 python3 - <<'PY'
 from pathlib import Path
 import re, sys
-# Keep this generic and public-safe. Add local/private blocklist terms via PUBLIC_COPY_EXTRA_BLOCKLIST if needed.
-base_terms = [r'\bDylan\b', r'file://', r'auth\.json', r'/Users/', r'/home/[^\s]+/\.hermes/hermes-agent']
+# Keep this generic and public-safe. The official public GitHub org/repo URL is allowed.
+base_patterns = [
+    re.compile(r'\bDylan\b'),
+    re.compile(r'\bAtlas\b', re.I),
+    re.compile(r'\bOpenClaw\b', re.I),
+    re.compile(r'\bPaperclip\b', re.I),
+    re.compile(r'\bNemoClaw\b', re.I),
+    re.compile(r'\bMac Mini\b|mac-mini', re.I),
+    re.compile(r'\bCape Town\b|Cape St Francis', re.I),
+    re.compile(r'\bFluid Medical\b|fluid-medical', re.I),
+    re.compile(r'\bCarl\b|\bKarl\b', re.I),
+    re.compile(r'\bFritz\b', re.I),
+    re.compile(r'\bDad\b|\bDAD\b|(^|[-_/])dad($|[-_/])', re.I),
+    re.compile(r'holiday-house', re.I),
+    re.compile(r'brain health', re.I),
+    re.compile(r'medical care', re.I),
+    re.compile(r'file://'),
+    re.compile(r'auth\.json'),
+    re.compile(r'/Users/'),
+    re.compile(r'/home/[^\s]+/\.hermes/hermes-agent'),
+]
 extra = [term for term in (Path('.public-copy-extra-blocklist').read_text().splitlines() if Path('.public-copy-extra-blocklist').exists() else []) if term.strip() and not term.strip().startswith('#')]
-if extra:
-    base_terms.extend(re.escape(term.strip()) for term in extra)
-blocked = re.compile('|'.join(base_terms))
+base_patterns.extend(re.compile(re.escape(term.strip()), re.I) for term in extra)
 errors=[]
 scanner_files = {'scripts/verify.sh'}
 for path in Path('.').rglob('*'):
@@ -68,7 +85,11 @@ for path in Path('.').rglob('*'):
     if '.git' in path.parts or not path.is_file() or path.suffix.lower() in {'.pdf','.png','.jpg','.jpeg','.webp','.ico'}:
         continue
     text=path.read_text(errors='ignore')
-    if blocked.search(text): errors.append(rel)
+    haystack=f'{rel}\n{text}'
+    for pat in base_patterns:
+        if pat.search(haystack):
+            errors.append(rel)
+            break
 if errors:
     print('PUBLIC_COPY_HYGIENE_FAIL')
     for e in errors: print('ERROR:', e)
@@ -77,7 +98,7 @@ print('PUBLIC_COPY_HYGIENE_PASS')
 PY
 printf '\n'
 
-printf '4. Hermes skill frontmatter...\n'
+printf '4. Hermes skill frontmatter + manifest...\n'
 python3 scripts/check-skill-frontmatter.py
 printf '\n'
 
@@ -87,19 +108,30 @@ if [[ "$dryrun_output" != *"DRY RUN"* ]]; then
   echo 'Install dry-run did not identify itself' >&2
   exit 1
 fi
+if [[ "$dryrun_output" != *"118 skills would be installed"* ]]; then
+  echo 'Install dry-run did not report 118 skills' >&2
+  echo "$dryrun_output" >&2
+  exit 1
+fi
 printf 'INSTALL_DRY_RUN_PASS\n\n'
 
-printf '6. Required docs/templates...\n'
+printf '6. Required docs/templates/skills...\n'
 python3 - <<'PY'
 from pathlib import Path
 required=[
  'README.md','ARCHITECTURE.md','AGENTS.md','docs/00-start-here.md','docs/learning-path.md',
  'templates/context-card.md','templates/owner-gates.md','templates/weekly-self-update.md',
  'templates/tasks.md','templates/verify.md','templates/changelog.md',
- 'tracks/00-day-one/01-first-20-minutes.md','tracks/05-capstone/01-portfolio-system.md',
- 'skills/hermes/dwai-day-one-ai-operator/SKILL.md',
- 'skills/hermes/dwai-builder-review-loop/SKILL.md',
- 'skills/hermes/dwai-entrepreneur-operator/SKILL.md'
+ 'tracks/00-day-one/01-first-20-minutes.md','tracks/03-agent-systems/02-optional-hermes.md','tracks/05-capstone/01-portfolio-system.md',
+ 'skills/hermes/README.md','skills/hermes/manifest.json',
+ 'skills/hermes/foundation/day-one-ai-operator/SKILL.md',
+ 'skills/hermes/foundation/builder-review-loop/SKILL.md',
+ 'skills/hermes/foundation/entrepreneur-operator/SKILL.md',
+ 'skills/hermes/software-development/systems-thinking-default/SKILL.md',
+ 'skills/hermes/software-development/team-review/SKILL.md',
+ 'skills/hermes/software-development/requesting-code-review/SKILL.md',
+ 'skills/hermes/software-development/ai-agent-routing/SKILL.md',
+ 'skills/hermes/software-development/public-reconstruction-router/SKILL.md',
 ]
 missing=[p for p in required if not Path(p).exists() or Path(p).stat().st_size == 0]
 if missing:
